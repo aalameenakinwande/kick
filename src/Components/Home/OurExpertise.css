@@ -1,0 +1,15 @@
+.animate-card {
+    opacity: 0;
+    transform: translateY(-50px); /* Adjust distance as needed */
+    animation: animate-card 3s forwards;
+  }
+  
+  @keyframes animate-card {
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+  
+
+  

@@ -1,0 +1,9 @@
+.featured-image {
+    transition: transform 0.2s ease-in-out;
+  }
+  
+  .featured-image:hover {
+    transform: scale(1.05); /* Increase size on hover */
+    cursor: pointer; /* Optional: Change cursor to pointer on hover */
+  }
+  
