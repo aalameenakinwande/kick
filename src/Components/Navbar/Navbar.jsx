@@ -1,5 +1,4 @@
 import React, { useState, useEffect } from "react";
-import { Link } from "react-router-dom"; // Import Link from react-router-dom
 import KickImage from "../../Images/KickLogo/KickLogo.svg";
 import "./Navbar.css";
 
@@ -53,9 +52,9 @@ const Navbar = () => {
       <nav className="bg-blue-100 fixed w-full z-10 top-0">
         <div className="max-w-7xl mx-auto px-2 sm:px-6 lg:px-8">
           <div className="flex items-center justify-center h-16">
-            <Link to="/" className="text-white text-lg font-bold">
+            <a href="/" className="text-white text-lg font-bold">
               <img src={KickImage} alt="Logo" className="h-auto w-80" />
-            </Link>
+            </a>
             <button
               className="text-black font-bold absolute right-4 lg:hidden"
               onClick={toggleMobileMenu}
@@ -78,20 +77,20 @@ const Navbar = () => {
               className="flex flex-col lg:flex-row space-y-2 lg:space-y-0 lg:space-x-4 nav-links-container"
               style={{ fontSize: "12px" }}
             >
-              <Link
-                to="/"
+              <a
+                href="/"
                 className={`text-gray-400 hover:text-white px-3 py-2 rounded-md font-medium ${
                   navbarSlideIn ? "nav-link-slide-in nav-link-1" : ""
                 }`}
               >
                 Home
-              </Link>
+              </a>
               <div
                 className="relative"
                 onMouseEnter={() => setHoverGhostwriting(true)}
                 onMouseLeave={() => setHoverGhostwriting(false)}
               >
-                <Link to="/ghostwriting">
+                <a href="/ghostwriting">
                   <p
                     className={`text-gray-400 hover:text-white px-3 py-2 rounded-md font-medium ${
                       navbarSlideIn ? "nav-link-slide-in nav-link-2" : ""
@@ -99,73 +98,73 @@ const Navbar = () => {
                   >
                     Professional Ghostwriting
                   </p>
-                </Link>
+                </a>
 
                 {hoverGhostwriting && (
                   <div className="absolute top-8 left-0 bg-[#14143a] rounded-md shadow-lg p-4">
-                    <Link
-                      to="/friction"
+                    <a
+                      href="/friction"
                       className="block px-4 py-2 text-gray-400 hover:text-white "
                     >
                       {" "}
                       Friction{" "}
-                    </Link>
-                    <Link
-                      to="/self-help"
+                    </a>
+                    <a
+                      href="/self-help"
                       className="block px-4 py-2 text-gray-400 hover:text-white "
                     >
                       {" "}
                       Self Help{" "}
-                    </Link>
-                    <Link
-                      to="/children"
+                    </a>
+                    <a
+                      href="/children"
                       className="block px-4 py-2 text-gray-400 hover:text-white "
                     >
                       {" "}
                       Children’s{" "}
-                    </Link>
-                    <Link
-                      to="/speeches"
+                    </a>
+                    <a
+                      href="/speeches"
                       className="block px-4 py-2 text-gray-400 hover:text-white "
                     >
                       {" "}
                       Speeches{" "}
-                    </Link>
-                    <Link
-                      to="/blog-content"
+                    </a>
+                    <a
+                      href="/blog-content"
                       className="block px-4 py-2 text-gray-400 hover:text-white "
                     >
                       {" "}
                       Blog Content{" "}
-                    </Link>
-                    <Link
-                      to="/business-books"
+                    </a>
+                    <a
+                      href="/business-books"
                       className="block px-4 py-2  text-gray-400 hover:text-white "
                     >
                       {" "}
                       Business Books{" "}
-                    </Link>
-                    <Link
-                      to="/general-nonfiction"
+                    </a>
+                    <a
+                      href="/general-nonfiction"
                       className="block px-4 py-2 text-gray-400 hover:text-white  "
                     >
                       {" "}
                       General Nonfiction{" "}
-                    </Link>
-                    <Link
-                      to="/memior-autobiograpghy"
+                    </a>
+                    <a
+                      href="/memior-autobiograpghy"
                       className="block px-4 py-2 text-gray-400 hover:text-white  "
                     >
                       {" "}
                       Memoir/Autobiography{" "}
-                    </Link>
-                    <Link
-                      to="/thought-leadership-pieces"
+                    </a>
+                    <a
+                      href="/thought-leadership-pieces"
                       className="block px-4 py-2  text-gray-400 hover:text-white "
                     >
                       {" "}
                       Thought leadership pieces{" "}
-                    </Link>
+                    </a>
                   </div>
                 )}
               </div>
@@ -174,7 +173,7 @@ const Navbar = () => {
                 onMouseEnter={() => setHoverCopywriting(true)}
                 onMouseLeave={() => setHoverCopywriting(false)}
               >
-                <Link to="/copywriting">
+                <a href="/copywriting">
                   <p
                     className={`text-gray-400 hover:text-white px-3 py-2 rounded-md font-medium ${
                       navbarSlideIn ? "nav-link-slide-in nav-link-3" : ""
@@ -182,30 +181,30 @@ const Navbar = () => {
                   >
                     Persuasive Copywriting
                   </p>
-                </Link>
+                </a>
 
                 {hoverCopywriting && (
                   <div className="absolute top-8 left-0 bg-[#14143a] text-white rounded-md shadow-lg p-4">
-                    <Link
-                      to="/email-outreach"
+                    <a
+                      href="/email-outreach"
                       className="block px-4 py-2 text-gray-400 hover:text-white "
                     >
                       {" "}
                       Email Outreach
-                    </Link>
-                    <Link
-                      to="/website-content"
+                    </a>
+                    <a
+                      href="/website-content"
                       className="block px-4 py-2 text-gray-400 hover:text-white "
                     >
                       Website content
-                    </Link>
-                    <Link
-                      to="/social-media-content"
+                    </a>
+                    <a
+                      href="/social-media-content"
                       className="block px-4 py-2 text-gray-400 hover:text-white "
                     >
                       {" "}
                       Social media content
-                    </Link>
+                    </a>
                   </div>
                 )}
               </div>
@@ -214,7 +213,7 @@ const Navbar = () => {
                 onMouseEnter={() => setHoverMarketing(true)}
                 onMouseLeave={() => setHoverMarketing(false)}
               >
-                <Link to="/marketing">
+                <a href="/marketing">
                   <p
                     className={`text-gray-400 hover:text-white px-3 py-2 rounded-md font-medium ${
                       navbarSlideIn ? "nav-link-slide-in nav-link-4" : ""
@@ -222,41 +221,41 @@ const Navbar = () => {
                   >
                     Marketing and Public Relations
                   </p>
-                </Link>
+                </a>
 
                 {hoverMarketing && (
                   <div className="absolute top-8 left-0 bg-[#14143a]  rounded-md shadow-lg p-4">
-                    <Link
-                      to="/sales-call-prompt"
+                    <a
+                      href="/sales-call-prompt"
                       className="block px-4 py-2 text-gray-400 hover:text-white "
                     >
                       {" "}
                       Sales Call Prompt
-                    </Link>
-                    <Link
-                      to="/brand-strategy"
+                    </a>
+                    <a
+                      href="/brand-strategy"
                       className="block px-4 py-2 text-gray-400 hover:text-white "
                     >
                       Brand Strategy
-                    </Link>
-                    <Link
-                      to="/video-content-editing"
+                    </a>
+                    <a
+                      href="/video-content-editing"
                       className="block px-4 py-2 text-gray-400 hover:text-white "
                     >
                       {" "}
                       Video content editing
-                    </Link>
+                    </a>
                   </div>
                 )}
               </div>
-              <Link
-                to="/readktn"
+              <a
+                href="/readktn"
                 className={`text-gray-400 hover:text-white px-3 py-2 rounded-md font-medium ${
                   navbarSlideIn ? "nav-link-slide-in nav-link-5" : ""
                 }`}
               >
                 Read KTN
-              </Link>
+              </a>
               <a
                 href="https://www.youtube.com/@KICKTHENARRATIVE"
                 target="_blank"
@@ -277,14 +276,14 @@ const Navbar = () => {
               >
                 KTN Plus
               </a>
-              <Link
-                to="/contact-us"
+              <a
+                href="/contact-us"
                 className={`text-gray-400 hover:text-white px-3 py-2 rounded-md font-medium ${
                   navbarSlideIn ? "nav-link-slide-in nav-link-7" : ""
                 }`}
               >
                 Contact Us
-              </Link>
+              </a>
             </div>
           </div>
         </div>
