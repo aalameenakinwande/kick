@@ -11,7 +11,8 @@ const Talkatives = () => {
     imageUrl: TALKATIVES,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           For any ghostwriting project we love clients who talk “too much!”
           <br />
           <br />

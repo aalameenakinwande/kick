@@ -11,7 +11,8 @@ const PerfectGhostwriterProject = () => {
     imageUrl: SPG,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           For decades, you've ignited careers with your insightful talks. You
           leave a speaking engagement, and eager faces follow, yearning for more
           than a 1-hour session. At the same time, your LinkedIn posts are
@@ -282,7 +283,7 @@ const PerfectGhostwriterProject = () => {
         relatedimageUrl: VSH,
         title:
           " Value Sells, Handouts Don't: How To Build a Sustainable Business",
-        link: "  /ktn/afroprenuership/build-sustainable-business",
+        link: "/ktn/afroprenuership/build-sustainable-business",
       },
       {
         relatedimageUrl: PPP,

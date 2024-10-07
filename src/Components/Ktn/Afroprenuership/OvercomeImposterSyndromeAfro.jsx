@@ -11,7 +11,8 @@ const OvercomeImposterSyndromeAfro = () => {
     imageUrl: IS,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Here’s how I overcame imposter syndrome!!
           <br />
           When I tell people I’m a writer, deep down, I understand that writing
@@ -75,17 +76,17 @@ const OvercomeImposterSyndromeAfro = () => {
       {
         relatedimageUrl: CGPT,
         title: " Cold outreach (Human vs Artificial Intelligence)",
-        link: " /ktn/afroprenuership/cold-outreach ",
+        link: "/ktn/afroprenuership/cold-outreach ",
       },
       {
         relatedimageUrl: UPTMM,
         title: " You don't need to have talent, have leverage",
-        link: " /ktn/afroprenuership/talent-leverage ",
+        link: "/ktn/afroprenuership/talent-leverage ",
       },
       {
         relatedimageUrl: TFC,
         title: "You can bill clients whatever you want",
-        link: " /ktn/afroprenuership/bill-clients ",
+        link: "/ktn/afroprenuership/bill-clients ",
       },
     ],
   };

@@ -12,7 +12,8 @@ const DontNiche = () => {
     imageUrl: DNAYP,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           “Niching down” is trumpeted for good reasons. It is often regarded as
           the golden key to business success. Target a specific audience, become
           an expert, and reap the rewards of specialized marketing and loyal
@@ -224,17 +225,17 @@ const DontNiche = () => {
       {
         relatedimageUrl: TFC,
         title: "You can bill clients whatever you want",
-        link: " /ktn/afroprenuership/bill-clients ",
+        link: "/ktn/afroprenuership/bill-clients ",
       },
       {
         relatedimageUrl: DM,
         title: " Debunking Myths About Crediting Ghostwriters",
-        link: " /ktn/afroprenuership/debunking-myths ",
+        link: "/ktn/afroprenuership/debunking-myths ",
       },
       {
         relatedimageUrl: HCC,
         title: " How to Craft Compelling Content as a Ghostwriter",
-        link: " /ktn/afroprenuership/craft-compelling-content ",
+        link: "/ktn/afroprenuership/craft-compelling-content ",
       },
     ],
   };

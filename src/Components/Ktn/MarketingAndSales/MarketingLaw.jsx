@@ -11,7 +11,8 @@ const MarketingLaw = () => {
     imageUrl: ML,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Delayed gratification is what the smart people call it but here’s the
           gist… <br />
           $1k/month allows YOU GROW ON THEM over several months- uncovering new
@@ -54,7 +55,7 @@ const MarketingLaw = () => {
         relatedimageUrl: LUMPSUM,
         title:
           "$1k/month contracts pay more than $10,000 lump sum projects",
-        link: "   /ktn/marketing-and-sales/lumpsum-project",
+        link: "/ktn/marketing-and-sales/lumpsum-project",
 
      
       },

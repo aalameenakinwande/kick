@@ -12,7 +12,8 @@ const TellYourStory = () => {
     imageUrl: TEllYOURSTORY,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
 
 
           Many times, you hear the phrase “Life is a movie,” and you probably think to yourself: “What does that even mean? Whose movie? Who’s paying? When did I audition for a role and how did I get it?”<br /><br />

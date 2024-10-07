@@ -102,13 +102,13 @@ const Path = () => {
     <div className="py-16 relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
         <div className="text-center">
-          <h2 className="text-3xl font-extrabold text-gray-900 mb-20 text-center">
+          <h2 className="md:text-3xl text-2xl font-extrabold text-gray-900 mb-20 text-center">
             The Path To Your Masterpiece
           </h2>
         </div>
         {/* Conditional rendering based on isMobile */}
         {isMobile ? (
-          <div className="grid grid-cols-1 gap-10">
+          <div className="grid grid-cols-2 gap-10"> {/* Changed grid-cols-1 to grid-cols-2 */}
             {cards.map((card, index) => (
               <div
                 key={index}
@@ -117,19 +117,17 @@ const Path = () => {
                 <div className="flex justify-center mb-4">
                   <FontAwesomeIcon
                     icon={card.icon}
-                    className="h-10 w-10 text-gray-700"
+                    className="h-5 w-5 text-gray-700"
                   />
                 </div>
                 <div>
                   <h3
-                    className="font-semibold justify-center text-center text-gray-900 mb-4"
-                    style={{ fontSize: "16px" }}
+                    className="font-semibold justify-center text-sm text-center text-gray-900 mb-4"
                   >
                     {card.title}
                   </h3>
                   <p
-                    className="text-gray-600 mb-4 justify-center text-center"
-                    style={{ fontSize: "12px" }}
+                    className="text-gray-600 mb-4 justify-center text-center text-xs"
                   >
                     {card.description}
                   </p>
@@ -173,7 +171,7 @@ const Path = () => {
         )}
         {/* Navigation buttons only shown on larger screens */}
         {!isMobile && (
-          <div className="absolute top-0 right-0 mt-4 flex space-x-2">
+          <div className="absolute top-0 left-0 mt-4 flex space-x-2"> {/* Adjusted position to the left */}
             <button
               onClick={handlePrev}
               className="bg-white rounded-full p-2 shadow-md hover:bg-gray-100 focus:outline-none"

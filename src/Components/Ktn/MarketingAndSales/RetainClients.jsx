@@ -11,7 +11,8 @@ const RetainClients = () => {
     imageUrl: LRAC,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Marketing isn’t presenting the full picture; it’s turning heads and
           hinting full picture!
           <br />

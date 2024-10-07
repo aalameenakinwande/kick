@@ -12,3 +12,22 @@
     transform: translateY(0);
   }
 }
+
+
+.bottom-images {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background-color: #1f1f1f; /* Adjust background color as needed */
+  padding-top: 40px; /* Adjust padding top/bottom as needed */
+  padding-bottom: 40px;
+}
+
+.bottom-images .flex {
+  justify-content: center;
+}
+
+.bottom-images a {
+  margin: 0 10px; /* Adjust margin between images as needed */
+}

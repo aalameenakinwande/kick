@@ -11,7 +11,8 @@ const MeditationInsomnia = () => {
     imageUrl: TAT,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           3rd April 2023 -Thoughts I meditated on at 12:07 AM <br /> <br />
           1. LIMITED MINDSET resembles CONTENTMENT, check yourself. <br />{" "}
           <br />

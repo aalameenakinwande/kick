@@ -11,7 +11,8 @@ const PracticalStrategies = () => {
     imageUrl: DM,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Believe it or not, in our information-saturated world of 2024,{" "}
           <a
             href="/ktn/afroprenuership/mastering-the-art-of-ghostwriting"
@@ -195,7 +196,7 @@ const PracticalStrategies = () => {
           <br />
           There's no precise answer when it comes to crediting ghostwriters. The{" "}
           <a
-            href="/ktn/afroprenuership/understanding-your-righs"
+            href="/ktn/afroprenuership/understanding-your-rights"
             style={{ color: "blue", textDecoration: "underline" }}
           >
             ethical approach{" "}
@@ -250,17 +251,17 @@ const PracticalStrategies = () => {
       {
         relatedimageUrl: HCC,
         title: " How to Craft Compelling Content as a Ghostwriter",
-        link: " /ktn/afroprenuership/craft-compelling-content ",
+        link: "/ktn/afroprenuership/craft-compelling-content ",
       },
       {
         relatedimageUrl: SSE,
         title: "Seven Top Strategies to Excel As A Ghostwriter ",
-        link: " /ktn/afroprenuership/seven-top-strategies ",
+        link: "/ktn/afroprenuership/seven-top-strategies ",
       },
       {
         relatedimageUrl: UAR,
         title: "Understanding Your Rights as A Ghostwriter ",
-        link: " /ktn/afroprenuership/understanding-your-righs ",
+        link: "/ktn/afroprenuership/understanding-your-rights ",
       },
     ],
   };

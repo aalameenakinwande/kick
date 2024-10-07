@@ -11,7 +11,8 @@ const ColdOutreachAfro = () => {
     imageUrl: CGPT,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           CHATGPT GAVE SHALLOW ADVICE WHEN ASKED “HOW TO COLD OUTREACH” …LISTEN
           <br />
           UP! Show potential clients what you’ll do for them they don’t want to
@@ -88,12 +89,12 @@ const ColdOutreachAfro = () => {
       {
         relatedimageUrl: IS,
         title: "How to overcome imposter syndrome in any industry ",
-        link: " /ktn/afroprenuership/overcome-imposter-syndrome ",
+        link: "/ktn/afroprenuership/overcome-imposter-syndrome ",
       },
       {
         relatedimageUrl: UPTMM,
         title: " You don't need to have talent, have leverage",
-        link: " /ktn/afroprenuership/talent-leverage ",
+        link: "/ktn/afroprenuership/talent-leverage ",
       },
     ],
   };

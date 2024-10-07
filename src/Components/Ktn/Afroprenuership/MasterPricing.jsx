@@ -11,7 +11,8 @@ const MasterPricing = () => {
     imageUrl: MPP,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           “We sincerely hope that those who cannot afford a Bang and Olufsen
           today never stop trying,” is an advert line by Bang and Olufsen, a
           high-end consumer electronics company. It is one of the most arrogant
@@ -281,7 +282,7 @@ const MasterPricing = () => {
       {
         relatedimageUrl: HGP,
         title: " How to Grow Your Business by Empowering Others",
-        link: " /ktn/afroprenuership/grow-your-business ",
+        link: "/ktn/afroprenuership/grow-your-business ",
       },
       {
         relatedimageUrl: MAG,

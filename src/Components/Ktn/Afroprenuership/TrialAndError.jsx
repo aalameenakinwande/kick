@@ -11,7 +11,8 @@ const TrialAndError = () => {
     imageUrl: ERROR,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           We all have the audacity to hope, the energy to desire, but few
           possess the childishness to make attempts.
           <br />
@@ -51,17 +52,17 @@ const TrialAndError = () => {
       {
         relatedimageUrl: BILLIONDOLLAR,
         title: " What is your cash cow?",
-        link: " /ktn/afroprenuership/what-is-your-cash-cow ",
+        link: "/ktn/afroprenuership/what-is-your-cash-cow ",
       },
       {
         relatedimageUrl: CGPT,
         title: " Cold outreach (Human vs Artificial Intelligence)",
-        link: " /ktn/afroprenuership/cold-outreach ",
+        link: "/ktn/afroprenuership/cold-outreach ",
       },
       {
         relatedimageUrl: IS,
         title: "How to overcome imposter syndrome in any industry ",
-        link: " /ktn/afroprenuership/overcome-imposter-syndrome ",
+        link: "/ktn/afroprenuership/overcome-imposter-syndrome ",
       },
     ],
   };

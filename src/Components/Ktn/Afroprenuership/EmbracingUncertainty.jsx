@@ -12,7 +12,8 @@ const EmbracingUncertainty = () => {
     imageUrl: EMUC,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Being a visionary entrepreneur can be such a lonely path on walk in
           because, half the time, you see what no one sees, or is at least
           willing to see. It can be genuinely frustrating because you are

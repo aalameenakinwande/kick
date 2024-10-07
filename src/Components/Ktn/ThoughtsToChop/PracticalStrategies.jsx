@@ -11,7 +11,8 @@ const PracticalStrategies = () => {
     imageUrl: PSC,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           The ability to speak confidently can feel like a superpower. You sit
           in a conference and you watch in awe how the speaker delivers their
           speech so smoothly, moving from one end of the stage to the other,

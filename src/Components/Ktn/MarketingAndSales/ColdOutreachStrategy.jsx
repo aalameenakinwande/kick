@@ -11,7 +11,8 @@ const ColdOutreachStrategy = () => {
     imageUrl: AI,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Cold outreach is an art AI CAN’T help you with… <br />
           Your message is secondary! …finding where “ideal clients” nest
           determines the success rate of your campaign. <br /> <br />

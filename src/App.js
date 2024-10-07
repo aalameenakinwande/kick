@@ -1,5 +1,6 @@
-import React, { Children } from "react";
+import React, { useEffect } from "react";
 import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
+import ReactGA from 'react-ga4'; // Ensure you use the right package for GA4
 import Navbar from "./Components/Navbar/Navbar";
 import Contact from "./Components/Contact/Contact";
 import ReadKtn from "./Components/Ktn/ReadKtn";
@@ -52,7 +53,6 @@ import Footer from "./Components/Footer/Footer";
 import FAQ from "./Components/Faq/Faq";
 import VideoContentEditing from "./Components/Services/Marketing/VideoContentEditing";
 import BrandStrategy from "./Components/Services/Marketing/BrandStrategy";
-import SalesCallPrompt from "./Components/Services/Marketing/SalesCallPrompt";
 import Marketing from "./Components/Services/Marketing/Marketing";
 import Copywriting from "./Components/Services/Copywriting/Copywriting";
 import EmailOutreach from "./Components/Services/Copywriting/EmailOutreach";
@@ -65,10 +65,53 @@ import BusinessBooks from "./Components/Services/Ghostwriting/BusinessBooks";
 import BlogContent from "./Components/Services/Ghostwriting/BlogContent";
 import Speeches from "./Components/Services/Ghostwriting/Speeches";
 import SelfHelp from "./Components/Services/Ghostwriting/SelfHelp";
-import Friction from "./Components/Services/Ghostwriting/Friction";
+import Fiction from "./Components/Services/Ghostwriting/Fiction";
 import Ghostwriting from "./Components/Services/Ghostwriting/Ghostwriting";
+import EffectivelyGhostwriter from "./Components/Ktn/Afroprenuership/EffectivelyGhostwriter";
+import HighValueClients from "./Components/Ktn/Afroprenuership/HighValueClients";
+import GhostwriteSeoContent from "./Components/Ktn/Afroprenuership/GhostwriteSeoContent";
+import OvercomeWritersBlock from "./Components/Ktn/Afroprenuership/OvercomeWritersBlock";
+import EstablishYourself from "./Components/Ktn/Afroprenuership/EstablishYourself";
+import Childrens from "./Components/Services/Ghostwriting/Childrens";
+import HighPerformanceTeam from "./Components/Ktn/Afroprenuership/HighPerformanceTeam";
+import GhostwritingForAuthors from "./Components/Ktn/Afroprenuership/GhostwritingForAuthors";
+import PricingPage from "./Components/Pricing/PricingPage";
+import GhostwritingInterviews from "./Components/Ktn/Afroprenuership/GhostwritingInterviews";
+import PersonalBrand from "./Components/Ktn/Afroprenuership/PersonalBrand";
+import FiveSigns from "./Components/Ktn/Afroprenuership/FiveSigns";
+import TopSkill from "./Components/Ktn/Afroprenuership/TopSkill";
+import WritingABook from "./Components/Ktn/Afroprenuership/WritingABook";
+import KeyLessons from "./Components/Ktn/Afroprenuership/KeyLessons";
+import HelpClientChoose from "./Components/Ktn/Afroprenuership/HelpClientChoose";
+import TellYourStoryAfro from "./Components/Ktn/Afroprenuership/TellYourStoryAfro";
+import PrivacyPolicy from "./Components/PrivacyPolicy/PrivacyPolicy";
+import EffectiveTips from "./Components/Ktn/Afroprenuership/EffectiveTips";
 
+
+const TRACKING_ID = "G-QHY6FFWDGP";
 function App() {
+  useEffect(() => {
+    // Initialize ReactGA with your tracking ID
+    ReactGA.initialize(TRACKING_ID);
+    // Send a pageview event to Google Analytics on component mount
+    ReactGA.send({ hitType: "pageview", page: window.location.pathname });
+  }, []);
+
+  useEffect(() => {
+    const handlePageView = (location) => {
+      ReactGA.send({ hitType: "pageview", page: location.pathname });
+    };
+
+    // Track page views on route changes
+    handlePageView(window.location);
+
+    // Listen to route changes
+    window.addEventListener('popstate', () => handlePageView(window.location));
+    return () => {
+      window.removeEventListener('popstate', () => handlePageView(window.location));
+    };
+  }, []);
+
   return (
     <Router>
       <Navbar />
@@ -116,11 +159,7 @@ function App() {
           exact
           element={<ParentsChildren />}
         />
-        <Route
-          path="/ktn/thought-to-chop/parents-dont-hate-children"
-          exact
-          element={<ParentsChildren />}
-        />
+      
         <Route
           path="/ktn/thought-to-chop/meditation-or-insomnia"
           exact
@@ -207,6 +246,53 @@ function App() {
           element={<IncreasePercievedValue />}
         />
         <Route
+          path="/ktn/afroprenuership/effectively-work-ghostwriter"
+          exact
+          element={<EffectivelyGhostwriter />}
+        />
+        <Route
+          path="/ktn/afroprenuership/ghostwrite-seo-content"
+          exact
+          element={<GhostwriteSeoContent />}
+        />
+        <Route
+          path="/ktn/afroprenuership/overcome-writers-block"
+          exact
+          element={<OvercomeWritersBlock />}
+        />
+        <Route
+          path="/ktn/afroprenuership/establish-yourself-as-a-thought-leader"
+          exact
+          element={<EstablishYourself />}
+        />
+          <Route
+          path="/ktn/afroprenuership/building_high_performing_ghostwriting_team"
+          exact
+          element={<HighPerformanceTeam />}
+        />
+        <Route
+          path="/ktn/afroprenuership/ghostwriting-for-authors"
+          exact
+          element={<GhostwritingForAuthors />}
+        /> <Route
+        path="/ktn/afroprenuership/ghostwriting-interview"
+        exact
+        element={<GhostwritingInterviews />}
+      />
+
+
+<Route
+        path="/ktn/afroprenuership/build-your-personal-brand"
+        exact
+        element={<PersonalBrand />}
+      />
+      
+        <Route
+          path="/ktn/afroprenuership/attract-highvalue-clients"
+          exact
+          element={<HighValueClients />}
+        />
+        <Route
           path="/ktn/afroprenuership/debunking-myths"
           exact
           element={<DebunkingMyths />}
@@ -222,7 +308,7 @@ function App() {
           element={<SevenStrategies />}
         />
         <Route
-          path="/ktn/afroprenuership/understanding-your-righs"
+          path="/ktn/afroprenuership/understanding-your-rights"
           exact
           element={<UnderstandingYourRights />}
         />
@@ -301,33 +387,104 @@ function App() {
           exact
           element={<DontNiche />}
         />{" "}
+
+<Route
+          path="/ktn/afroprenuership/five-signs-ghostwriters-need"
+          exact
+          element={<FiveSigns />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/top-skill-every-ghostwriter-should-have"
+          exact
+          element={<TopSkill />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/writing-a-book-is-great-for-your-business"
+          exact
+          element={<WritingABook />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/key-lessons-from-famous-ghostwritten-books"
+          exact
+          element={<KeyLessons />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/how-to-help-clients-choose-the-best-publishing-path"
+          exact
+          element={<HelpClientChoose />}
+        />{" "}
+
+
+        
+<Route
+          path="/ktn/afroprenuership/tell-your-story-the-power-of-ghostwriting"
+          exact
+          element={<TellYourStoryAfro />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/expert-tips-to-publicize-your-book"
+          exact
+          element={<EffectiveTips />}
+        />{" "}
+
+
+
         <Route path="/Faq" exact element={<FAQ />} />
         <Route
-          path="/video-content-editing"
+          path="/video-production"
           exact
           element={<VideoContentEditing />}
         />{" "}
         <Route path="/brand-strategy" exact element={<BrandStrategy />} />{" "}
-        <Route path="/sales-call-prompt" exact element={<SalesCallPrompt />} />{" "}
         <Route path="/marketing" exact element={<Marketing />} />
-
         <Route path="/copywriting" exact element={<Copywriting />} />
         <Route path="/email-outreach" exact element={<EmailOutreach />} />
         <Route path="/website-content" exact element={<WebsiteContent />} />
-        <Route path="/social-media-content" exact element={<SocialMediaContent />} />
-
-
+        <Route path="/social-media" exact element={<SocialMediaContent />} />
         <Route path="/ghostwriting" exact element={<Ghostwriting />} />
-        <Route path="/friction" exact element={<Friction />} />
+        <Route path="/fiction" exact element={<Fiction />} />
         <Route path="/self-help" exact element={<SelfHelp />} />
-        <Route path="/children" exact element={<Children />} />
+        <Route path="/children" exact element={<Childrens />} />
         <Route path="/speeches" exact element={<Speeches />} />
         <Route path="/blog-content" exact element={<BlogContent />} />
         <Route path="/business-books" exact element={<BusinessBooks />} />
-        <Route path="/general-nonfiction" exact element={<GeneralNonFriction />} />
-        <Route path="/memior-autobiograpghy" exact element={<MemiorBiography />} />
-        <Route path="/thought-leadership-pieces" exact element={<ThoughtLeadershipPieces />} />
+        <Route
+          path="/general-nonfiction"
+          exact
+          element={<GeneralNonFriction />}
+        />
+        <Route
+          path="/memior-autobiograpghy"
+          exact
+          element={<MemiorBiography />}
+        />
+        <Route
+          path="/thought-leadership"
+          exact
+          element={<ThoughtLeadershipPieces />}
+        />
+
+<Route
+          path="/pricing"
+          exact
+          element={<PricingPage />}
+        />
+        
+<Route
+          path="/privacy-policy"
+          exact
+          element={<PrivacyPolicy />}
+        />
       </Routes>
+
+
+
+      
 
       <Footer />
     </Router>

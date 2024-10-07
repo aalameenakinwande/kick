@@ -17,8 +17,131 @@ import UAR from "../../Images/blogpics/afroprenueship/UAR.webp";
 import SSE from "../../Images/blogpics/afroprenueship/SSE.webp";
 import HCC from "../../Images/blogpics/afroprenueship/HCC.webp";
 import DM from "../../Images/blogpics/afroprenueship/DM.webp";
+import HCG from "../../Images/blogpics/afroprenueship/HCG.webp";
+import HWG from "../../Images/blogpics/afroprenueship/HWG.webp";
+import HGSC from "../../Images/blogpics/afroprenueship/HGSC.webp";
+import HCWB from "../../Images/blogpics/afroprenueship/HCWB.webp";
+import ETLN from "../../Images/blogpics/afroprenueship/ETLN.webp";
+import BHPGT from "../../Images/blogpics/afroprenueship/BHPGT.webp";
+import TIB from "../../Images/blogpics/afroprenueship/TIB.png";
+import CIPG from "../../Images/blogpics/afroprenueship/CIPG.webp";
+import BPBG from "../../Images/blogpics/afroprenueship/BPBG.webp";
+import SUNG from "../../Images/blogpics/afroprenueship/SUNG.webp";
+import TSE from "../../Images/blogpics/afroprenueship/TSE.webp";
+import WBGYB from "../../Images/blogpics/afroprenueship/WBGYB.webp";
+import KLFGB from "../../Images/blogpics/afroprenueship/KLFGB.webp";
+import HCCBPP from "../../Images/blogpics/afroprenueship/HCCBPP.webp";
+import TYSTPG from "../../Images/blogpics/afroprenueship/TYSTPG.webp";
+import TIP from "../../Images/blogpics/afroprenueship/TIP.webp";
 
 const aPosts = [
+  {
+    title:
+      "Expert Tips to Publicize Your Book Effectively with a Ghostwriter",
+    date: "October 04, 2024",
+    image: TIP,
+    url: "/ktn/afroprenuership/expert-tips-to-publicize-your-book",
+  },
+  {
+    title:
+      "Why Your Story Matters: How Ghostwriting Can Bring Your Life to the Page",
+    date: "September 27, 2024",
+    image: TYSTPG,
+    url: "/ktn/afroprenuership/tell-your-story-the-power-of-ghostwriting",
+  },
+  {
+    title:
+      "How to Help Clients Choose the Best Publishing Path: A Comprehensive Guide for Ghostwriters",
+    date: "September 20, 2024",
+    image: HCCBPP,
+    url: "/ktn/afroprenuership/how-to-help-clients-choose-the-best-publishing-path",
+  },
+  {
+    title: "Key Lessons to Learn from Famous Ghostwritten Books",
+    date: "September 13, 2024",
+    image: KLFGB,
+    url: "/ktn/afroprenuership/key-lessons-from-famous-ghostwritten-books",
+  },
+  {
+    title: "Writing a Book is Great for Your Business",
+    date: "September 06, 2024",
+    image: WBGYB,
+    url: "/ktn/afroprenuership/writing-a-book-is-great-for-your-business",
+  },
+  {
+    title: "Top Skills Every Ghostwriter Should Have",
+    date: "August 30, 2024",
+    image: TSE,
+    url: "/ktn/afroprenuership/top-skill-every-ghostwriter-should-have",
+  },
+  {
+    title: "5 Signs You Need a Ghostwriter for Your Next Book",
+    date: "August 23, 2024",
+    image: SUNG,
+    url: "/ktn/afroprenuership/five-signs-ghostwriters-need",
+  },
+  {
+    title: "How Ghostwriters Can Help You Build Your Personal Brand",
+    date: "August 16, 2024",
+    image: BPBG,
+    url: "/ktn/afroprenuership/build-your-personal-brand",
+  },
+  {
+    title:
+      "Ghostwriting Interviews: Conducting Effective Sessions With Clients ",
+    date: "August 09, 2024",
+    image: CIPG,
+    url: "/ktn/afroprenuership/ghostwriting-interview",
+  },
+  {
+    title: "Ghostwriting for Authors: Turning Ideas into Bestsellers",
+    date: "August 02, 2024",
+    image: TIB,
+    url: "/ktn/afroprenuership/ghostwriting-for-authors",
+  },
+  {
+    title: "Building a High-performing Ghostwriting Team",
+    date: "July 26, 2024",
+
+    image: BHPGT,
+    url: "/ktn/afroprenuership/building_high_performing_ghostwriting_team",
+  },
+  {
+    title:
+      "How Ghostwriting Can Help You Establish Yourself as a Thought Leader",
+    date: "July 19, 2024",
+
+    image: ETLN,
+    url: "/ktn/afroprenuership/establish-yourself-as-a-thought-leader",
+  },
+  {
+    title: "How to Overcome Writer’s Block as A Ghostwriter",
+    date: "July 12, 2024",
+
+    image: HCWB,
+    url: "/ktn/afroprenuership/overcome-writers-block",
+  },
+  {
+    title: "How to Ghostwrite SEO Content That Ranks",
+    date: "July 05, 2024",
+
+    image: HGSC,
+    url: "/ktn/afroprenuership/ghostwrite-seo-content",
+  },
+  {
+    title: "How to effectively work with a ghostwriter",
+    date: "June 27, 2024",
+
+    image: HWG,
+    url: "/ktn/afroprenuership/effectively-work-ghostwriter",
+  },
+  {
+    title: "How to Attract High-Value Clients as a Ghostwriter",
+    date: "June 21, 2024",
+
+    image: HCG,
+    url: "/ktn/afroprenuership/attract-highvalue-clients",
+  },
   {
     title: "Debunking Myths About Crediting Ghostwriters",
     date: "June 17, 2024",
@@ -45,12 +168,8 @@ const aPosts = [
     date: "May 24, 2024",
 
     image: UAR,
-    url: "/ktn/afroprenuership/understanding-your-righs",
+    url: "/ktn/afroprenuership/understanding-your-rights",
   },
-
-
-
-
 
   {
     title: "How Ghostwriters Shape Public Content",
@@ -74,15 +193,13 @@ const aPosts = [
     url: "/ktn/afroprenuership/build-sustainable-business",
   },
   {
-    title: "The Power Of Playful Persistence: Why Entrepreneurs Need A Touch Of Childishness",
+    title:
+      "The Power Of Playful Persistence: Why Entrepreneurs Need A Touch Of Childishness",
     date: "April 05, 2024",
 
     image: PPP,
     url: "/ktn/afroprenuership/powerful-playful-persistence",
   },
-
-
-
 
   {
     title: "How to Grow Your Business by Empowering Others",
@@ -99,22 +216,21 @@ const aPosts = [
     url: "/ktn/afroprenuership/master-premium-pricing",
   },
   {
-    title: "Mastering the Art of Ghostwriting: Essential Tips and Tricks for Success",
+    title:
+      "Mastering the Art of Ghostwriting: Essential Tips and Tricks for Success",
     date: "February 09, 2024",
 
     image: MAG,
     url: "/ktn/afroprenuership/mastering-the-art-of-ghostwriting",
   },
   {
-    title: "Embracing Uncertainty: How visionary entrepreneurs navigate the unknown",
+    title:
+      "Embracing Uncertainty: How visionary entrepreneurs navigate the unknown",
     date: "January 26, 2024",
 
     image: EMUC,
     url: "/ktn/afroprenuership/embracing-uncertainty",
   },
-
-
-
 
   {
     title: "What is your cash cow?",
@@ -146,9 +262,6 @@ const aPosts = [
     url: "/ktn/afroprenuership/overcome-imposter-syndrome",
   },
 
-
-
-
   {
     title: "You don't need to have talent, have leverage",
     date: "February 17, 2023",
@@ -164,7 +277,8 @@ const aPosts = [
     url: "/ktn/afroprenuership/bill-clients",
   },
   {
-    title: "Don’t Niche Away Your Profit: Why Diversification Is Key For Business Success",
+    title:
+      "Don’t Niche Away Your Profit: Why Diversification Is Key For Business Success",
     date: "June 06, 2023",
 
     image: DNAYP,

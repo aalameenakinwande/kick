@@ -11,7 +11,8 @@ const ParentsChildren = () => {
     imageUrl: LEOD,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Light serves to expose or direct, depending on context and situation.
           Light coming into a situation can mean clarity and direction and in
           other situations, light thrown in will mean uncovering that which was

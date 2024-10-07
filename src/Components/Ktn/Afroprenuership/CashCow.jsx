@@ -10,7 +10,8 @@ const CashCow = () => {
     imageUrl: BILLIONDOLLAR,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Billion-dollar ideas trump billion-dollar handouts…
           <br />
           <br />
@@ -72,12 +73,12 @@ const CashCow = () => {
       {
         relatedimageUrl: ERROR,
         title: "Trial and error makes you wise ",
-        link: "/ktn/afroprenuership/trial-and-error  ",
+        link: "/ktn/afroprenuership/trial-and-error",
       },
       {
         relatedimageUrl: CGPT,
         title: " Cold outreach (Human vs Artificial Intelligence)",
-        link: " /ktn/afroprenuership/cold-outreach ",
+        link: "/ktn/afroprenuership/cold-outreach",
       },
     ],
   };

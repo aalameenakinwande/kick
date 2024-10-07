@@ -11,7 +11,7 @@ const PracticalStrategiesJourney = () => {
     imageUrl: KGJ,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "14px" }}>
+        <p className="mt-10" style={{ fontSize: "15px" }}>
           The world craves stories. From captivating novels to social media
           threads to movie scripts, informational blog posts, and news articles,
           writing will always be in fashion. In other words, the world is

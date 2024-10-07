@@ -11,7 +11,8 @@ const SucceedBusiness = () => {
     imageUrl: HSB,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           How to succeed in any business Businesses are either born out of
           selfishness or selflessness. The lure to own a business is attractive.
           The desire to be in control is a natural human phenomenon.
@@ -103,7 +104,7 @@ const SucceedBusiness = () => {
       {
         relatedimageUrl: LUMPSUM,
         title: "$1k/month contracts pay more than $10,000 lump sum projects",
-        link: "   /ktn/marketing-and-sales/lumpsum-project",
+        link: "/ktn/marketing-and-sales/lumpsum-project",
       },
     ],
   };

@@ -10,7 +10,8 @@ const ValueSells = () => {
     imageUrl: VSH,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Business funding as it is these days is full of tempting options with
           catchy names: venture capital, grants, angel investors, and
           crowdfunding. These all promise the allure of rapid growth fueled by
@@ -210,7 +211,7 @@ const ValueSells = () => {
         relatedimageUrl: SPG,
         title:
           " How to Vet and Select the Perfect Ghostwriter for Your Project",
-        link: "  /ktn/afroprenuership/perfect-ghostwriter-project",
+        link: "/ktn/afroprenuership/perfect-ghostwriter-project",
       },
       {
         relatedimageUrl: PPP,
@@ -221,7 +222,7 @@ const ValueSells = () => {
       {
         relatedimageUrl: HGP,
         title: " How to Grow Your Business by Empowering Others",
-        link: " /ktn/afroprenuership/grow-your-business ",
+        link: "/ktn/afroprenuership/grow-your-business ",
       },
     ],
   };

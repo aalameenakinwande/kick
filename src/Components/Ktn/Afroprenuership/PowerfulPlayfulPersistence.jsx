@@ -12,7 +12,8 @@ const PowerfulPlayfulPersistence = () => {
     imageUrl: PPP,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Suits, ties, roundtable meetings and presentations, coffee,
           motivational speeches, strict pacing, and monitoring are things we
           picture when we think of a successful entrepreneur. The traits they
@@ -227,17 +228,17 @@ const PowerfulPlayfulPersistence = () => {
         relatedimageUrl: VSH,
         title:
           " Value Sells, Handouts Don't: How To Build a Sustainable Business",
-        link: "  /ktn/afroprenuership/build-sustainable-business",
+        link: "/ktn/afroprenuership/build-sustainable-business",
       },
       {
         relatedimageUrl: HGP,
         title: " How to Grow Your Business by Empowering Others",
-        link: " /ktn/afroprenuership/grow-your-business ",
+        link: "/ktn/afroprenuership/grow-your-business ",
       },
       {
         relatedimageUrl: MPP,
         title: " How to master pricing at premium",
-        link: " /ktn/afroprenuership/master-premium-pricing ",
+        link: "/ktn/afroprenuership/master-premium-pricing ",
       },
     ],
   };

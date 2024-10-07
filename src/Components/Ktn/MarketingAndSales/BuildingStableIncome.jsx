@@ -11,7 +11,7 @@ const BuildingStableIncome = () => {
     imageUrl: RCR,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "14px" }}>
+        <p className="mt-10" style={{ fontSize: "15px" }}>
           <strong>Highlight customer testimonials and success stories:</strong>{" "}
           The freelancer's life: freedom, flexibility, and the constant slog for
           the next project. While the “independence” is undeniably appealing,

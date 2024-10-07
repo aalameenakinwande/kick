@@ -11,7 +11,8 @@ const Gym = () => {
     imageUrl: STBGG,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Driving to the gym to run treadmills feels a bit odd knowing I
           could’ve run to the gym and back home as a full work-out session Here
           are some HUSH HUSH motivations for remaining a gym member-

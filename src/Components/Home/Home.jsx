@@ -10,11 +10,10 @@ const Home = () => {
   return (
     <>
       <Hero />
+      <OurExpertise />
+      <Cta /> <Testimonial /> <Path />
       <OurWork />
       <Cta />
-      <Testimonial />
-      <OurExpertise />
-      <Path />
     </>
   );
 };

@@ -11,7 +11,8 @@ const FeelingOfSelling = () => {
     imageUrl: NCSA,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Don’t sell alcohol to people in remission to meet sales quotas, you’ll
           feel yuck! <br /> <br />
           Observe keyboards when crafting marketing narratives- “yoU” comes
@@ -53,7 +54,7 @@ const FeelingOfSelling = () => {
       {
         relatedimageUrl: LUMPSUM,
         title: "$1k/month contracts pay more than $10,000 lump sum projects",
-        link: "   /ktn/marketing-and-sales/lumpsum-project",
+        link: "/ktn/marketing-and-sales/lumpsum-project",
       },
       {
         relatedimageUrl: ML,

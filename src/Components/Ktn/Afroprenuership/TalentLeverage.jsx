@@ -11,7 +11,8 @@ const TalentLeverage = () => {
     imageUrl: UPTMM,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Earn a living using other people’s talent! You’ve heard OPM (other
           people’s money) echoed in the investing world… OPT (other people’s
           talent) is perhaps not echoed as fervently but celebrated nonetheless.
@@ -84,12 +85,12 @@ const TalentLeverage = () => {
       {
         relatedimageUrl: IS,
         title: "How to overcome imposter syndrome in any industry ",
-        link: " /ktn/afroprenuership/overcome-imposter-syndrome ",
+        link: "/ktn/afroprenuership/overcome-imposter-syndrome ",
       },
       {
         relatedimageUrl: TFC,
         title: "You can bill clients whatever you want",
-        link: " /ktn/afroprenuership/bill-clients ",
+        link: "/ktn/afroprenuership/bill-clients ",
       },
       {
         relatedimageUrl: DNAYP,

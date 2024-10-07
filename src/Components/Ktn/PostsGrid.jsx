@@ -1,5 +1,7 @@
 import React from 'react';
 import './PostsGrid.css'
+import { NavLink } from "react-router-dom";
+
 
 
 const PostsGrid = ({ posts }) => {
@@ -12,16 +14,16 @@ const PostsGrid = ({ posts }) => {
           style={{ animationDelay: `${index * 1}s` }} // Staggered delay
         >
           <div className="flex-shrink-0 relative">
-            <a href={post.url}>
+            <NavLink to={post.url}>
               <img
                 src={post.image}
                 alt={post.title}
-                className="h-32 w-auto object-cover rounded-lg transition duration-300 transform hover:scale-110"
+                className="h-20 md:h-32 w-auto object-cover rounded-lg transition duration-300 transform hover:scale-110"
               />
-            </a>
+            </NavLink>
           </div>
           <div className="ml-4 flex-1">
-            <a href={post.url} className="text-black-600 hover:underline text-sm font-bold">{post.title}</a>
+            <NavLink to={post.url} className="text-black-600 hover:underline text-xs md:text-sm font-bold">{post.title}</NavLink>
             <p className="text-gray-600 text-sm" style={{fontSize: '10px'}}>Date: {post.date}</p>
           </div>
         </div>

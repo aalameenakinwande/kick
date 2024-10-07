@@ -11,7 +11,8 @@ const UnderstandingYourRights = () => {
     imageUrl: UAR,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           The irony of the headline, isn’t it? A{" "}
           <a
             href="/ktn/marketing-and-sales/practical-strategies-journey"
@@ -265,7 +266,7 @@ const UnderstandingYourRights = () => {
         relatedimageUrl: SPG,
         title:
           " How to Vet and Select the Perfect Ghostwriter for Your Project",
-        link: "  /ktn/afroprenuership/perfect-ghostwriter-project",
+        link: "/ktn/afroprenuership/perfect-ghostwriter-project",
       },
     ],
   };

@@ -11,7 +11,8 @@ const PerfectGhostwriterProject = () => {
     imageUrl: HGP,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Empowering others is not just a noble pursuit; it's a strategic
           approach to building lasting success. It is having the ability to
           leverage other people’s talent to make money. If your greatest
@@ -269,7 +270,7 @@ const PerfectGhostwriterProject = () => {
       {
         relatedimageUrl: MPP,
         title: " How to master pricing at premium",
-        link: " /ktn/afroprenuership/master-premium-pricing ",
+        link: "/ktn/afroprenuership/master-premium-pricing ",
       },
       {
         relatedimageUrl: MAG,

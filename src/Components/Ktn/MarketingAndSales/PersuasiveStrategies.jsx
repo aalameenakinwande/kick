@@ -11,7 +11,7 @@ const PersuasiveStrategies = () => {
     imageUrl: PS,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "14px" }}>
+        <p className="mt-10" style={{ fontSize: "15px" }}>
           We've all been there. You meticulously craft a shopping list,
           prioritizing needs over fleeting desires. The concept of opportunity
           cost lurks in the back of your mind, reminding you of the trade-offs

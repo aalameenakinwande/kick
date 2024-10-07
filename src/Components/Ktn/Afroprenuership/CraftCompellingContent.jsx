@@ -11,7 +11,8 @@ const CraftCompellingContent = () => {
     imageUrl: HCC,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           There are different reasons why a thought leader, an influencer or
           even an aspiring author will choose to hire a ghostwriter. The reasons
           include being unable to commit the required time, fear of failure,
@@ -215,7 +216,7 @@ const CraftCompellingContent = () => {
       {
         relatedimageUrl: DM,
         title: " Debunking Myths About Crediting Ghostwriters",
-        link: " /ktn/afroprenuership/debunking-myths ",
+        link: "/ktn/afroprenuership/debunking-myths ",
       },
       {
         relatedimageUrl: SSE,
@@ -225,7 +226,7 @@ const CraftCompellingContent = () => {
       {
         relatedimageUrl: UAR,
         title: "Understanding Your Rights as A Ghostwriter ",
-        link: " /ktn/afroprenuership/understanding-your-righs ",
+        link: "/ktn/afroprenuership/understanding-your-rights",
       },
     ],
   };

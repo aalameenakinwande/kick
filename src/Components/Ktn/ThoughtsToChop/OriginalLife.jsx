@@ -11,7 +11,8 @@ const OriginalLife = () => {
     imageUrl: MYLWTA,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           A life worth talking about must first be lived. Quality stories are
           never risk-averse tales. <br /> <br />
           It’s true for legends! All the greats referenced today- the Rosa

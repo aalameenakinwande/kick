@@ -11,7 +11,8 @@ const RobtheWorld = () => {
     imageUrl: ROB,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Your experience answers someone’s search for answers- tell your story,
           and offer that service! You’ve lived and learned, don’t leave with the
           lessons; <br /> <br />

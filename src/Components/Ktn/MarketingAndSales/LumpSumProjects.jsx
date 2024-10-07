@@ -11,7 +11,8 @@ const LumpSumProjects = () => {
     imageUrl: LUMPSUM,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           High conversion” sales emails, scripts, and pitches are just
           arguments;
           <br />

@@ -1,11 +1,11 @@
-import DM from '../../Images/blogpics/afroprenueship/DM.webp'
+import TIP from "../../Images/blogpics/afroprenueship/TIP.webp";
 
 const FeaturedPostConts = {
-  title: "Debunking Myths About Crediting Ghostwriters",
-  date: "June 17, 2024",
+  title: "Expert Tips to Publicize Your Book Effectively with a Ghostwriter",
+  date: "October 04, 2024",
   description:
-    "Believe it or not, in our information-saturated world of 2024, ghostwriting remains misunderstood. A quick Google search might explain the basics, but questions linger...",
-  image: DM,
+    "One of the biggest avoidable mistakes many first-time authors make is failing to invest the same time, resources, and effort that they put into writing their book into publicizing the end product, which ultimately undermines the initial investment. They mostly treat it as an afterthought—literally and figuratively...",
+  image: TIP,
   author: "Afropreneurship",
 };
 

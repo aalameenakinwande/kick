@@ -12,7 +12,7 @@ const MasteringColdPitching = () => {
     imageUrl: MCP,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "14px" }}>
+        <p className="mt-10" style={{ fontSize: "15px" }}>
           <a href="/ktn/afroprenuership/mastering-the-art-of-ghostwriting" style={{ color: "blue", textDecoration: "underline" }}>
             Ghostwriting{" "}
           </a>{" "}

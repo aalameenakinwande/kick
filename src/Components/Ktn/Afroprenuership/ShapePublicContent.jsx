@@ -13,7 +13,8 @@ const ShapePublicContent = () => {
     imageUrl: GSC,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           They weave narratives, bring ideas to life, and tell engaging stories,
           yet their names do not appear on any book cover or byline.{" "}
           <a
@@ -287,19 +288,19 @@ const ShapePublicContent = () => {
       {
         relatedimageUrl: UAR,
         title: "Understanding Your Rights as A Ghostwriter ",
-        link: " /ktn/afroprenuership/understanding-your-righs ",
+        link: "/ktn/afroprenuership/understanding-your-rights ",
       },
       {
         relatedimageUrl: SPG,
         title:
           " How to Vet and Select the Perfect Ghostwriter for Your Project",
-        link: "  /ktn/afroprenuership/perfect-ghostwriter-project",
+        link: "/ktn/afroprenuership/perfect-ghostwriter-project",
       },
       {
         relatedimageUrl: VSH,
         title:
           " Value Sells, Handouts Don't: How To Build a Sustainable Business",
-        link: "  /ktn/afroprenuership/build-sustainable-business",
+        link: "/ktn/afroprenuership/build-sustainable-business",
       },
     ],
   };

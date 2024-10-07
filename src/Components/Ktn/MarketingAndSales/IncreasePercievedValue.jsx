@@ -11,7 +11,8 @@ const IncreasePercievedValue = () => {
     imageUrl: CBE,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           You can earn $96k, $36k or $144k annually, depending on the month as a
           solopreneur. Content presented like that embodies the essence of
           copywriting, marketing, and sales. <br /> <br />

@@ -11,7 +11,8 @@ const SevenStrategies = () => {
     imageUrl: SSE,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           {" "}
           <a
             href="/ktn/marketing-and-sales/practical-strategies-journey"
@@ -168,7 +169,7 @@ const SevenStrategies = () => {
           <br />
           <br />● <strong> Contract Clarity: </strong>A{" "}{" "}
           <a
-            href="/ktn/afroprenuership/understanding-your-righs"
+            href="/ktn/afroprenuership/understanding-your-rights"
             style={{ color: "blue", textDecoration: "underline" }}
           >
             well-defined contract
@@ -248,12 +249,12 @@ const SevenStrategies = () => {
       {
         relatedimageUrl: HCC,
         title: " How to Craft Compelling Content as a Ghostwriter",
-        link: " /ktn/afroprenuership/craft-compelling-content ",
+        link: "/ktn/afroprenuership/craft-compelling-content ",
       },
       {
         relatedimageUrl: UAR,
         title: "Understanding Your Rights as A Ghostwriter ",
-        link: " /ktn/afroprenuership/understanding-your-righs ",
+        link: "/ktn/afroprenuership/understanding-your-rights ",
       },
       {
         relatedimageUrl: GSC,

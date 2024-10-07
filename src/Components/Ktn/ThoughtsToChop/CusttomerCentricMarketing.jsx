@@ -11,7 +11,7 @@ const CusttomerCentricMarketing = () => {
     imageUrl: FBS,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+        <p className="mt-10" style={{ fontSize: "15px" }}>
           In 2017,
           <a href="https://www.nbcnews.com/news/nbcblk/pepsi-ad-kendall-jenner-echoes-black-lives-matter-sparks-anger-n742811" style={{ color: "blue", textDecoration: "underline" }}>
             Pepsi released an advert

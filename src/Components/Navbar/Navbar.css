@@ -37,6 +37,20 @@
   animation-delay: 1.2s;
 }
 
+.nav-links-container {
+  display: flex;
+  flex-wrap: nowrap;
+  font-size: 12px;
+}
+
+.relative {
+  position: relative;
+}
+
+.absolute {
+  position: absolute;
+}
+
 /* Styles for Mobile */
 @media (max-width: 1024px) {
   .nav-link-slide-in {
@@ -91,16 +105,16 @@
     background-color: transparent;
   }
 
-  .lg .nav-links-container {
+  .nav-links-container {
     align-items: center;
     text-align: left;
   }
 
-  .lg .nav-links-container a {
+  .nav-links-container a {
     font-size: 12px;
   }
 
-  .lg .mobile-menu-open {
+  .mobile-menu-open {
     display: block;
     position: relative;
     background-color: transparent;

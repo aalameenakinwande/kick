@@ -4,7 +4,8 @@ import Rebecca from "../../../Images/testimonialpics/rebecca.webp";
 import Eze from "../../../Images/testimonialpics/eze.webp";
 import Ag from "../../../Images/testimonialpics/ag.webp";
 
-const teamMembers = [
+const testimonials = [
+  
   {
     name: "Ag Goldsmith",
     role: (
@@ -14,8 +15,10 @@ const teamMembers = [
         Charleston, South Carolina, United States.
       </>
     ),
-    imgSrc: Ag,
-    description:
+    image: Ag,
+    rating: 5,
+    header: "Accountability Partners",
+    testimonial:
       "This is a great team! Very intellectual, and efficient, and serves as great accountability partners for projects you work on.",
   },
   {
@@ -27,11 +30,12 @@ const teamMembers = [
         Bristol, United Kingdom.
       </>
     ),
-    imgSrc: Rebecca,
-    description:
+    image: Rebecca,
+    rating: 5,
+    header: "Kick, You Walk The Talk",
+    testimonial:
       "Kick, you walk the talk. Your range of services to help budding authors share their message with a wider audience is vital in a world of fake news, turmoil, and constant change. I always learn and am inspired when exploring the experiences of others who have faced challenges. It lifts both spirits and potential.",
   },
-
   {
     name: "Douglas Eze, CFF",
     role: (
@@ -41,34 +45,39 @@ const teamMembers = [
         Washington DC-Baltimore Area, United States.
       </>
     ),
-    imgSrc: Eze,
-    description:
+    image: Eze,
+    rating: 5,
+    header: "Truly Remarkable",
+    testimonial:
       "I love seeing a band of young people come together to create something and you have created something truly remarkable here; I happily recommend your services to people",
   },
 ];
 
 const VideoContentEditing = () => {
-  const [loaded, setLoaded] = useState(false);
+ const [loaded, setLoaded] = useState(false);
+
+ const [currentIndex, setCurrentIndex] = useState(0);
+
+ const next = () => {
+   setCurrentIndex((prevIndex) => (prevIndex + 3) % testimonials.length);
+ };
+
+ const prev = () => {
+   setCurrentIndex(
+     (prevIndex) => (prevIndex - 3 + testimonials.length) % testimonials.length
+   );
+ };
+
+ const getCurrentTestimonials = () => {
+   return testimonials.slice(currentIndex, currentIndex + 3);
+ };
 
   useEffect(() => {
     // After component mounts, set loaded to true to trigger animation
     setLoaded(true);
   }, []);
 
-  const [selectedMember, setSelectedMember] = useState(null);
-  const [isModalOpen, setIsModalOpen] = useState(false);
-
-  const openModal = (member) => {
-    setSelectedMember(member);
-    setIsModalOpen(true);
-    document.body.style.overflow = "hidden"; // Disable scroll
-  };
-
-  const closeModal = () => {
-    setSelectedMember(null);
-    setIsModalOpen(false);
-    document.body.style.overflow = "auto"; // Enable scroll
-  };
+ 
   return (
     <>
       <div
@@ -78,11 +87,12 @@ const VideoContentEditing = () => {
         <div className="relative bg-gray-900 bg-opacity-75 py-44 mt-10 md:py-60 md:mt-32">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className={`text-center ${loaded ? "slide-in" : ""}`}>
-              <h1 className="text-4xl font-extrabold text-white sm:text-5xl md:text-6xl">
+              <h1 className="font-extrabold text-white text-3xl md:text-5xl">
                 Preserve your essence
               </h1>
               <p className="mt-10 text-xl text-gray-300">
-                Tell us your idea and vision for your brand, products, or
+            
+              Tell us your idea and vision for your brand, products, or
                 services, We’ll create visually compelling content to endear
                 your audience to you, enough so you remain top of mind and close
                 more sales.
@@ -101,62 +111,65 @@ const VideoContentEditing = () => {
           </div>
         </div>
       </div>
-      <div className="container mx-auto p-6 max-w-7xl py-16">
-        <h2 className="text-3xl font-extrabold text-gray-900 mb-20 text-center">
-          Great People Blow Our Trumpet
-        </h2>
-        <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 gap-6">
-          {teamMembers.map((member, index) => (
-            <div key={index} className="text-center relative group">
-              <div className="relative w-32 h-32 mx-auto">
+
+
+      <div className="max-w-[1600px] mx-auto py-12">
+      <h3 className="text-center text-blue-500 mb-4 text-md md:text-lg font-bold">
+        A+ RATED GHOSTWRITING AND MARKETING SERVICES
+      </h3>
+      <h2 className="text-3xl font-bold text-center mb-12">
+        Recent Testimonials
+      </h2>
+      <div className="flex justify-between items-center">
+        <button
+          onClick={prev}
+          className="text-3xl p-2 text-gray-600 hover:text-gray-800"
+        >
+          {"<"}
+        </button>
+        <div className="flex justify-center space-x-4 overflow-hidden">
+          {getCurrentTestimonials().map((item, index) => (
+            <div
+              key={index}
+              className="bg-white border border-gray-300 shadow-md rounded-lg p-6 w-96 h-[700px] flex-shrink-0 flex flex-col justify-between"
+            >
+              <div className="flex-grow">
+                <div className="flex justify-between items-center mb-4">
+                  <div>
+                    {[...Array(item.rating)].map((_, i) => (
+                      <span key={i} className="text-yellow-500">
+                        ★
+                      </span>
+                    ))}
+                  </div>
+                </div>
+                <p className="text-lg font-bold">{item.header}</p>
+                <p className="text-gray-600 mb-4 mt-6 whitespace-pre-line">
+                  {item.testimonial}
+                </p>
+              </div>
+              <div className="flex items-center">
                 <img
-                  src={member.imgSrc}
-                  alt={member.name}
-                  className="rounded-full w-full h-full object-cover"
+                  src={item.image}
+                  alt={item.name}
+                  className="w-12 h-12 rounded-full mr-4"
                 />
-                <div
-                  className="absolute inset-0 flex items-center justify-center rounded-full bg-blue-500 opacity-0 transition-opacity duration-300 group-hover:opacity-80 cursor-pointer"
-                  onClick={() => openModal(member)}
-                >
-                  <span className="text-white text-md font-bold">
-                    READ MORE
-                  </span>
+                <div>
+                  <p className="font-bold">{item.name}</p>
+                  <p className="text-sm">{item.role}</p>
                 </div>
               </div>
-              <h3 className="mt-4 text-md font-medium">{member.name}</h3>
-              <p className="text-gray-600" style={{ fontSize: "12px" }}>
-                {member.role}
-              </p>
             </div>
           ))}
         </div>
-        {isModalOpen && (
-          <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
-            <div className="bg-white p-6 rounded-lg shadow-lg text-center relative max-w-md mx-auto">
-              <button
-                className="absolute top-2 right-2 text-gray-500 text-2xl"
-                onClick={closeModal}
-              >
-                &times;
-              </button>
-              <img
-                src={selectedMember.imgSrc}
-                alt={selectedMember.name}
-                className="rounded-full w-24 h-24 mx-auto mb-4"
-              />
-              <h3 className="text-md font-medium mb-2">
-                {selectedMember.name}
-              </h3>
-              <p className="text-gray-600 mb-10" style={{ fontSize: "12px" }}>
-                {selectedMember.role}
-              </p>
-              <p className="text-gray-800 mb-4" style={{ fontSize: "15px" }}>
-                {selectedMember.description}
-              </p>
-            </div>
-          </div>
-        )}
+        <button
+          onClick={next}
+          className="text-3xl p-2 text-gray-600 hover:text-gray-800"
+        >
+          {">"}
+        </button>
       </div>
+    </div>
 
       <div className="flex flex-col md:flex-row bg-blue-100 p-4 mb-10 md:p-10">
         <div className="flex-1 text-black p-6 md:p-0 md:text-sm md:pr-4">
@@ -178,6 +191,7 @@ const VideoContentEditing = () => {
           LET'S MEET
         </a>
       </div>
+      {/* <VideoComponent src={Video1} /> */}
     </>
   );
 };

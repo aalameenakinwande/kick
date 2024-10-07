@@ -1,25 +1,11 @@
 import React, { useEffect, useState } from "react";
 import CopywritingImage from "../../../Images/pages/copyImage.webp";
-
 import Donnie from "../../../Images/testimonialpics/donnie.webp";
 import Megan from "../../../Images/testimonialpics/megan.webp";
 import Solaru from "../../../Images/testimonialpics/solaru.webp";
 import Path from "../../Home/Path";
 
-const teamMembers = [
-  {
-    name: "Megan Tribble",
-    role: (
-      <>
-        Content Marketer and Coach,
-        <br />
-        Danville, Indiana, United States.
-      </>
-    ),
-    imgSrc: Megan,
-    description:
-      "Love the direction you went with the narrative, fantastic writing. Gosh, I can just imagine the types of people who would benefit from YOU telling their story, you’re creating artwork with words– fantastic. Keep up the good work.",
-  },
+const testimonials = [ 
   {
     name: "Donnie McFall, MBA",
     role: (
@@ -29,9 +15,26 @@ const teamMembers = [
         Minneapolis, Minnesota, United States.
       </>
     ),
-    imgSrc: Donnie,
-    description:
+    image: Donnie,
+    rating: 5,
+    header: "Awesome Team",
+    testimonial:
       "This team is an awesome team. Truly awesome. That word is overused, but you truly fill that word with meaning. It is truly an honor to read your work.",
+  },
+  {
+    name: "Megan Tribble",
+    role: (
+      <>
+        Content Marketer and Coach,
+        <br />
+        Danville, Indiana, United States.
+      </>
+    ),
+    image: Megan,
+    rating: 5,
+    header: "Creating Artwork With Words",
+    testimonial:
+      "Love the direction you went with the narrative, fantastic writing. Gosh, I can just imagine the types of people who would benefit from YOU telling their story, you’re creating artwork with words– fantastic. Keep up the good work.",
   },
   {
     name: "Elizabeth Solaru",
@@ -42,8 +45,10 @@ const teamMembers = [
         London Area, United Kingdom.
       </>
     ),
-    imgSrc: Solaru,
-    description:
+    image: Solaru,
+    rating: 5,
+    header: "Contextualization and Personalization",
+    testimonial:
       "Contextualization and personalization are what AI is lacking right now. There will always be a need for great writers like Kick’s.",
   },
 ];
@@ -56,20 +61,22 @@ const EmailOutreach = () => {
     setLoaded(true);
   }, []);
 
-  const [selectedMember, setSelectedMember] = useState(null);
-  const [isModalOpen, setIsModalOpen] = useState(false);
+  const [currentIndex, setCurrentIndex] = useState(0);
 
-  const openModal = (member) => {
-    setSelectedMember(member);
-    setIsModalOpen(true);
-    document.body.style.overflow = "hidden"; // Disable scroll
+  const next = () => {
+    setCurrentIndex((prevIndex) => (prevIndex + 3) % testimonials.length);
   };
 
-  const closeModal = () => {
-    setSelectedMember(null);
-    setIsModalOpen(false);
-    document.body.style.overflow = "auto"; // Enable scroll
+  const prev = () => {
+    setCurrentIndex(
+      (prevIndex) => (prevIndex - 3 + testimonials.length) % testimonials.length
+    );
   };
+
+  const getCurrentTestimonials = () => {
+    return testimonials.slice(currentIndex, currentIndex + 3);
+  };
+
   return (
     <>
       <div
@@ -79,12 +86,12 @@ const EmailOutreach = () => {
         <div className="relative bg-gray-900 bg-opacity-75 py-44 mt-10 md:py-60 md:mt-32">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div className={`text-center ${loaded ? "slide-in" : ""}`}>
-              <h1 className="text-4xl font-extrabold text-white sm:text-5xl md:text-6xl">
+              <h1 className=" font-extrabold text-white text-3xl md:text-5xl">
                 We use words to paint pictures so your audience pays attention
                 and money{" "}
               </h1>
               <p className="mt-10 text-xl text-gray-300">
-                "High conversion" sales emails, call scripts, and pitches are
+              High conversion" sales emails, call scripts, and pitches are
                 just arguments; You must speak with a good volume of qualified
                 leads using compelling arguments- We deliver and clients blow
                 our trumpet!{" "}
@@ -103,62 +110,64 @@ const EmailOutreach = () => {
           </div>
         </div>
       </div>
-      <div className="container mx-auto p-6 max-w-7xl py-16">
-        <h2 className="text-3xl font-extrabold text-gray-900 mb-20 text-center">
-          Great People Blow Our Trumpet
-        </h2>
-        <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 gap-6">
-          {teamMembers.map((member, index) => (
-            <div key={index} className="text-center relative group">
-              <div className="relative w-32 h-32 mx-auto">
+      
+        <div className="max-w-[1600px] mx-auto py-12">
+      <h3 className="text-center text-blue-500 mb-4 text-md md:text-lg font-bold">
+        A+ RATED GHOSTWRITING AND MARKETING SERVICES
+      </h3>
+      <h2 className="text-3xl font-bold text-center mb-12">
+        Recent Testimonials
+      </h2>
+      <div className="flex justify-between items-center">
+        <button
+          onClick={prev}
+          className="text-3xl p-2 text-gray-600 hover:text-gray-800"
+        >
+          {"<"}
+        </button>
+        <div className="flex justify-center space-x-4 overflow-hidden">
+          {getCurrentTestimonials().map((item, index) => (
+            <div
+              key={index}
+              className="bg-white border border-gray-300 shadow-md rounded-lg p-6 w-96 h-[700px] flex-shrink-0 flex flex-col justify-between"
+            >
+              <div className="flex-grow">
+                <div className="flex justify-between items-center mb-4">
+                  <div>
+                    {[...Array(item.rating)].map((_, i) => (
+                      <span key={i} className="text-yellow-500">
+                        ★
+                      </span>
+                    ))}
+                  </div>
+                </div>
+                <p className="text-lg font-bold">{item.header}</p>
+                <p className="text-gray-600 mb-4 mt-6 whitespace-pre-line">
+                  {item.testimonial}
+                </p>
+              </div>
+              <div className="flex items-center">
                 <img
-                  src={member.imgSrc}
-                  alt={member.name}
-                  className="rounded-full w-full h-full object-cover"
+                  src={item.image}
+                  alt={item.name}
+                  className="w-12 h-12 rounded-full mr-4"
                 />
-                <div
-                  className="absolute inset-0 flex items-center justify-center rounded-full bg-blue-500 opacity-0 transition-opacity duration-300 group-hover:opacity-80 cursor-pointer"
-                  onClick={() => openModal(member)}
-                >
-                  <span className="text-white text-md font-bold">
-                    READ MORE
-                  </span>
+                <div>
+                  <p className="font-bold">{item.name}</p>
+                  <p className="text-sm">{item.role}</p>
                 </div>
               </div>
-              <h3 className="mt-4 text-md font-medium">{member.name}</h3>
-              <p className="text-gray-600" style={{ fontSize: "12px" }}>
-                {member.role}
-              </p>
             </div>
           ))}
         </div>
-        {isModalOpen && (
-          <div className="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50">
-            <div className="bg-white p-6 rounded-lg shadow-lg text-center relative max-w-md mx-auto">
-              <button
-                className="absolute top-2 right-2 text-gray-500 text-2xl"
-                onClick={closeModal}
-              >
-                &times;
-              </button>
-              <img
-                src={selectedMember.imgSrc}
-                alt={selectedMember.name}
-                className="rounded-full w-24 h-24 mx-auto mb-4"
-              />
-              <h3 className="text-md font-medium mb-2">
-                {selectedMember.name}
-              </h3>
-              <p className="text-gray-600 mb-10" style={{ fontSize: "12px" }}>
-                {selectedMember.role}
-              </p>
-              <p className="text-gray-800 mb-4" style={{ fontSize: "15px" }}>
-                {selectedMember.description}
-              </p>
-            </div>
-          </div>
-        )}
+        <button
+          onClick={next}
+          className="text-3xl p-2 text-gray-600 hover:text-gray-800"
+        >
+          {">"}
+        </button>
       </div>
+    </div>
 
       <div className="flex flex-col md:flex-row bg-blue-100 p-4 mb-10 md:p-10">
         <div className="flex-1 text-black p-6 md:p-0 md:text-sm md:pr-4">

@@ -11,7 +11,8 @@ const BillClientsAfro = () => {
     imageUrl: TFC,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Give so much value they feel criminal not paying your worth!
           <br />
           No good deed goes unpunished these days…
@@ -48,18 +49,18 @@ const BillClientsAfro = () => {
       {
         relatedimageUrl: UPTMM,
         title: " You don't need to have talent, have leverage",
-        link: " /ktn/afroprenuership/talent-leverage ",
+        link: "/ktn/afroprenuership/talent-leverage",
       },
       {
         relatedimageUrl: DNAYP,
         title:
           " Don’t Niche Away Your Profit: Why Diversification Is Key For Business Success",
-        link: " /ktn/afroprenuership/dont-niche-away-your-profit ",
+        link: "/ktn/afroprenuership/dont-niche-away-your-profit",
       },
       {
         relatedimageUrl: DM,
         title: " Debunking Myths About Crediting Ghostwriters",
-        link: " /ktn/afroprenuership/debunking-myths ",
+        link: "/ktn/afroprenuership/debunking-myths",
       },
     ],
   };

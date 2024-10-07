@@ -11,7 +11,8 @@ const GrowYourConfidence = () => {
     imageUrl: SPC,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Listen to confident people speak you’ll start expressing yourself
           confidently…
           <br />

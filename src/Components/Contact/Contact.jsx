@@ -2,8 +2,8 @@ import React, { useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faEnvelope, faPhone } from "@fortawesome/free-solid-svg-icons";
 import {
+  faInstagram,
   faLinkedin,
-  faTwitter,
   faYoutube,
 } from "@fortawesome/free-brands-svg-icons";
 import ContactImage from "../../Images/ContactImages/contact.jpg";
@@ -31,7 +31,7 @@ const Contact = () => {
       {/* Hero Section */}
       <div className="bg-[#14143a] text-white py-48 px-4 text-center">
         <h1 className="text-4xl font-bold mb-4">Contact Us</h1>
-        <p className="text-lg">
+        <p className="text-md md:text-xl">
           Get in touch with us for any inquiries or questions
         </p>
       </div>
@@ -138,14 +138,14 @@ const Contact = () => {
 
         {/* Right Part: Contact Details */}
         <div className="lg:w-1/2 px-4 py-8">
-          <div className="mb-4">
-            <img
-            
-              src={ContactImage}
-              alt="Contact us"
-              className="rounded-lg shadow-md"
-            />
-          </div>
+        <div className="mb-4">
+  <img
+    src={ContactImage}
+    alt="Contact us"
+    className="rounded-lg shadow-md transition-transform transform hover:scale-105 hover:opacity-90"
+  />
+</div>
+
           <div className="mb-4">
             <div className="mb-2">
               <p className="font-bold mb-1">Email</p>
@@ -172,7 +172,8 @@ const Contact = () => {
           <p className="font-bold md:mt-5">Follow us on</p>
           <div className="flex space-x-4 mt-2">
             <a
-              href="https://www.linkedin.com/company/kick-co-synergy-ltd/"
+              href="https://www.linkedin.com/company/kick-co-synergy-ltd/"   target="_blank"
+                    rel="noopener noreferrer"
               className="text-gray-500 hover:text-blue-500"
             >
               <div className="border border-grey-500 p-2 rounded-md">
@@ -180,15 +181,17 @@ const Contact = () => {
               </div>
             </a>
             <a
-              href="https://x.com/kickandco?s=21&t=I3hvJ4XmHL1Sk_-jyLnuhg"
+              href="https://www.instagram.com/kick.thenarrative/?g=5"   target="_blank"
+                    rel="noopener noreferrer"
               className="text-gray-500  hover:text-blue-500"
             >
               <div className="border border-grey-500 p-2 rounded-md">
-                <FontAwesomeIcon icon={faTwitter} className="text-[#1DA1F2]" />
+                <FontAwesomeIcon icon={faInstagram} className="text-[#1DA1F2]" />
               </div>
             </a>
             <a
-              href="https://www.youtube.com/@KICKTHENARRATIVE"
+              href="https://www.youtube.com/@KICKTHENARRATIVE"   target="_blank"
+                    rel="noopener noreferrer"
               className="text-gray-500 hover:text-blue-500"
             >
               <div className="border border-grey-500 p-2 rounded-md">

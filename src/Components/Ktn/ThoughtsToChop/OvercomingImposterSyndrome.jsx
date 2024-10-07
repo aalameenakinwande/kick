@@ -11,7 +11,8 @@ const OvercomingImposterSyndrome = () => {
     imageUrl: IMS,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           For many, it’s not the feeling of being a fraud. It appears subtly as
           having to prove yourself to everyone every time, staying humble by
           playing down your abilities, and accepting what is thrown at you in

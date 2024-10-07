@@ -12,7 +12,8 @@ const MasteringArtGhostwriting = () => {
     imageUrl: MAG,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Anyone can write,{" "}
           <a
             href="https://www.linkedin.com/feed/update/urn:li:activity:7046104217861644288/?updateEntityUrn=urn%3Ali%3Afs_feedUpdate%3A%28V2%2Curn%3Ali%3Aactivity%3A7046104217861644288%29"
@@ -278,7 +279,7 @@ const MasteringArtGhostwriting = () => {
       {
         relatedimageUrl: MPP,
         title: " How to master pricing at premium",
-        link: " /ktn/afroprenuership/master-premium-pricing ",
+        link: "/ktn/afroprenuership/master-premium-pricing ",
       },
       {
         relatedimageUrl: EMUC,

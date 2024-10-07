@@ -2,6 +2,8 @@
 import React from 'react';
 import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
 import { faWhatsapp, faTwitter, faLinkedin } from '@fortawesome/free-brands-svg-icons';
+import { NavLink } from "react-router-dom";
+
 import './ReadKtnProps.css';
 
 const ReadKtnProps = ({ blog }) => {
@@ -34,25 +36,25 @@ const ReadKtnProps = ({ blog }) => {
 
       {/* Share Icons - Pushed to the Right with Space Between */}
       <div className="flex items-center justify-end mt-10 space-x-4">
-        <a href={linkedInShareUrl} className="text-black hover:text-gray-700" target="_blank" rel="noopener noreferrer">
+        <NavLink to={linkedInShareUrl} className="text-black hover:text-gray-700" target="_blank" rel="noopener noreferrer">
           <span className="share-icon">
             <FontAwesomeIcon icon={faLinkedin} className="text-base text-gray-600" />
           </span>
-        </a>
-        <a href={twitterShareUrl} className="text-black hover:text-gray-700" target="_blank" rel="noopener noreferrer">
+        </NavLink>
+        <NavLink to={twitterShareUrl} className="text-black hover:text-gray-700" target="_blank" rel="noopener noreferrer">
           <span className="share-icon">
             <FontAwesomeIcon icon={faTwitter} className="text-base text-gray-600" />
           </span>
-        </a>
-        <a href={whatsappShareUrl} className="text-black hover:text-gray-700" target="_blank" rel="noopener noreferrer">
+        </NavLink>
+        <NavLink to={whatsappShareUrl} className="text-black hover:text-gray-700" target="_blank" rel="noopener noreferrer">
           <span className="share-icon">
             <FontAwesomeIcon icon={faWhatsapp} className="text-base text-gray-600" />
           </span>
-        </a>
+        </NavLink>
       </div>
 
       {/* Blog Image */}
-      <img src={imageUrl} alt="Blog" className="w-full mt-4 rounded-lg shadow-md" />
+      <img src={imageUrl} alt="Blog" className="w-full mt-4 rounded-lg shadow-md transition-transform duration-300 hover:shadow-lg hover:scale-105" />
 
       {/* Blog Text */}
       <div className="mt-4 text-lg leading-relaxed">
@@ -69,9 +71,9 @@ const ReadKtnProps = ({ blog }) => {
               <img src={blog.relatedimageUrl} alt={`Related Blog ${index + 1}`} className="w-full h-38" />
               <div className="p-4">
                 <h3 className="text-lg font-semibold mb-2">
-                  <a href={blog.link} className="text-blue-500 hover:underline text-sm">
+                  <NavLink to={blog.link} className="text-blue-500 hover:underline text-sm">
                     {blog.title}
-                  </a>
+                  </NavLink>
                 </h3>
               </div>
             </div>

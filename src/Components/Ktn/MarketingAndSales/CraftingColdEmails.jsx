@@ -11,7 +11,8 @@ const CraftingColdEmails = () => {
     imageUrl: CEC,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Cold emails are very powerful, especially in this age and time of
           globalization. The world is becoming smaller, and anyone is easier to
           find. Companies no longer plunge their sales team into the deep in

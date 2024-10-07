@@ -11,7 +11,8 @@ const TheTruth = () => {
     imageUrl: TRUTH,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           Truth is the remedy for all internal struggles.
           <br />
           <br />

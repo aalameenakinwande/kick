@@ -11,7 +11,8 @@ const Whore = () => {
     imageUrl: WAH,
     content: (
       <>
-        <p className="mt-10" style={{ fontSize: "13px" }}>
+               <p className="mt-10" style={{ fontSize: "15px" }}>
+
           We’re all whores; we just sell different parts of ourselves” -Thomas
           Shelby, OBE.
           <br />
