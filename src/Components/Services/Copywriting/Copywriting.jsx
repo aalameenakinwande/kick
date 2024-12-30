@@ -4,6 +4,7 @@ import Donnie from "../../../Images/testimonialpics/donnie.webp";
 import Megan from "../../../Images/testimonialpics/megan.webp";
 import Solaru from "../../../Images/testimonialpics/solaru.webp";
 import Path from "../../Home/Path";
+import CopywritingServices from "./CopywritingServices";
 
 const testimonials = [ 
   {
@@ -109,6 +110,7 @@ const Copywriting = () => {
         </div>
       </div>
       
+      <CopywritingServices />
         <div className="max-w-[1600px] mx-auto py-12">
       <h3 className="text-center text-blue-500 mb-4 text-md md:text-lg font-bold">
         A+ RATED GHOSTWRITING AND MARKETING SERVICES

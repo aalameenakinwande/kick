@@ -1,4 +1,4 @@
-import React, { useState } from "react";
+import React, { useState, useEffect } from "react";
 import Ralph from "../../Images/testimonialpics/Ralph.webp";
 import Susan from "../../Images/testimonialpics/susan.webp";
 import Christina from "../../Images/testimonialpics/chritiana.webp";
@@ -198,19 +198,37 @@ const testimonials = [
 
 const Testimonial = () => {
   const [currentIndex, setCurrentIndex] = useState(0);
+  const [isMobile, setIsMobile] = useState(window.innerWidth <= 768);
+
+  useEffect(() => {
+    const handleResize = () => {
+      setIsMobile(window.innerWidth <= 768);
+    };
+
+    window.addEventListener("resize", handleResize);
+    return () => window.removeEventListener("resize", handleResize);
+  }, []);
 
   const next = () => {
-    setCurrentIndex((prevIndex) => (prevIndex + 3) % testimonials.length);
+    setCurrentIndex((prevIndex) =>
+      isMobile
+        ? (prevIndex + 1) % testimonials.length
+        : (prevIndex + 3) % testimonials.length
+    );
   };
 
   const prev = () => {
-    setCurrentIndex(
-      (prevIndex) => (prevIndex - 3 + testimonials.length) % testimonials.length
+    setCurrentIndex((prevIndex) =>
+      isMobile
+        ? (prevIndex - 1 + testimonials.length) % testimonials.length
+        : (prevIndex - 3 + testimonials.length) % testimonials.length
     );
   };
 
   const getCurrentTestimonials = () => {
-    return testimonials.slice(currentIndex, currentIndex + 3);
+    return isMobile
+      ? testimonials.slice(currentIndex, currentIndex + 1)
+      : testimonials.slice(currentIndex, currentIndex + 3);
   };
 
   return (
@@ -232,7 +250,7 @@ const Testimonial = () => {
           {getCurrentTestimonials().map((item, index) => (
             <div
               key={index}
-              className="bg-white border border-gray-300 shadow-md rounded-lg p-6 w-96 h-[700px] flex-shrink-0 flex flex-col justify-between"
+              className="bg-white border border-gray-300 shadow-md rounded-lg p-10 w-96 h-[700px] flex-shrink-0 flex flex-col justify-between"
             >
               <div className="flex-grow">
                 <div className="flex justify-between items-center mb-4">

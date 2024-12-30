@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect, useState } from 'react';
 import Navbar from "../Navbar/Navbar";
 import bima from "../../Images/homeHero.webp";
 import { NavLink } from "react-router-dom";
@@ -11,8 +11,39 @@ import Icon4 from "../../Images/parthners/rjenb.png";
 import Icon5 from "../../Images/parthners/dewtech.svg";
 import Icon6 from "../../Images/parthners/kamwebb.png";
 import Icon7 from "../../Images/parthners/humanlifeb.png";
+import NewsletterPopup from "../Newsletter/NewsletterPopup";
 
 const Hero = () => {
+  const [isPopupOpen, setIsPopupOpen] = useState(false);
+
+  // Show the popup after a delay when the component is first loaded
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setIsPopupOpen(true);
+    }, 1000); // Show popup after 1 second
+
+    return () => clearTimeout(timer); // Clear timer on unmount
+  }, []);
+
+  // Disable/Enable scrolling based on the popup state
+  useEffect(() => {
+    if (isPopupOpen) {
+      document.body.style.overflow = 'hidden'; // Disable scrolling
+    } else {
+      document.body.style.overflow = 'auto'; // Enable scrolling when popup is closed
+    }
+
+    // Cleanup on component unmount
+    return () => {
+      document.body.style.overflow = 'auto';
+    };
+  }, [isPopupOpen]);
+
+  // Function to close the popup
+  const handleClosePopup = () => {
+    setIsPopupOpen(false);
+  };
+
   return (
     <div
       className="relative bg-cover bg-center bg-no-repeat"
@@ -21,6 +52,8 @@ const Hero = () => {
       <Navbar /> {/* Include your Navbar component */}
       <div className="relative bg-gray-900 bg-opacity-75 py-44 mt-10 md:py-60 md:mt-26">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <NewsletterPopup isOpen={isPopupOpen} onClose={handleClosePopup} />
+
           <div className="text-center">
             <h1 className="font-extrabold text-white text-3xl md:text-5xl">
               Living life is your role,

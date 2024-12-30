@@ -23,19 +23,7 @@ const PricingPage = () => {
           </button>
         </div>
         <p className="text-lg mb-10 text-justify">
-          We're a team of Ghostwriters, Copywriters, Video producers, Editors,
-          and Digital marketers who collaboratively create written and visual
-          content that preserves, represents, and sells our clients’ brands,
-          stories, services, and products to their ideal audience.
-          
-          <br /><br /> We service a
-          global clientele including Coaches, Wealth strategists, C-suite
-          professionals, Public speakers, Authors, Executive leaders,
-          organization directors, world leaders, etc. <br /><br />We deliver projects and
-          services including book ghostwriting, Social media and Web content
-          creation, Sales video production, Brand/Platform Management, Marketing
-          campaigns, and more..
-        </p>
+        We're creating content narratives that position clients and sell their offers to their ideal audience        </p>
         <div className="mt-6 sm:mt-8 flex justify-center">
           <a
             href="https://calendly.com/kalukalu/discovery-call"

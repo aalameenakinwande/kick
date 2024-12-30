@@ -1,11 +1,11 @@
-import TIP from "../../Images/blogpics/afroprenueship/TIP.webp";
+import TSSO from "../../Images/blogpics/afroprenueship/TSSO.webp";
 
 const FeaturedPostConts = {
-  title: "Expert Tips to Publicize Your Book Effectively with a Ghostwriter",
-  date: "October 04, 2024",
+  title: "3 Success Stories of Entrepreneurs Who Partnered With Ghostwriters",
+  date: "December 27, 2024",
   description:
-    "One of the biggest avoidable mistakes many first-time authors make is failing to invest the same time, resources, and effort that they put into writing their book into publicizing the end product, which ultimately undermines the initial investment. They mostly treat it as an afterthought—literally and figuratively...",
-  image: TIP,
+    "An article on a leading business platform posed the question: \"Why haven’t you written a book yet?\" It highlighted several renowned entrepreneurs who have authored books, implying that if they could find the time, so could you...",
+  image: TSSO,
   author: "Afropreneurship",
 };
 

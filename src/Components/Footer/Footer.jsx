@@ -15,10 +15,7 @@ const Footer = () => {
           <div>
             <h2 className="text-2xl font-bold text-white mb-4">Kick & Co</h2>
             <p className="text-gray-400 text-sm">
-              We Ghostwrite books and ensure they’re sold! Our Ghostwriting and
-              Marketing services also cater to other brands’ products and
-              offers. We create and market content that sell your brand offerings to
-              your ideal audience.
+            We're creating content narratives that position clients and sell their offers to their ideal audience
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-8">

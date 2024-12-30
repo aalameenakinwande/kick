@@ -9,6 +9,7 @@ import David from "../../../Images/testimonialpics/david.webp";
 import Path from "../../Home/Path";
 import { NavLink } from "react-router-dom";
 import OurWork from "../../Home/OurWork";
+import GhostwritingServices from "./GhostwritingServices";
 
 const testimonials = [
   {
@@ -165,6 +166,9 @@ const Ghostwriting = () => {
           </div>
         </div>
       </div>
+
+<GhostwritingServices />
+    
 
       <OurWork />
 

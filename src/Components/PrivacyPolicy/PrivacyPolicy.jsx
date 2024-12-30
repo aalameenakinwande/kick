@@ -2,11 +2,14 @@ import React from 'react';
 
 const PrivacyPolicy = () => {
   return (
-    <div className="bg-white py-24  lg:py-44 px-4 lg:px-32">
+    <div className="bg-white py-24 lg:py-44 px-4 lg:px-32">
       <h1 className="text-3xl font-bold text-gray-900 mb-4">Privacy Policy for Kick&CO Synergy</h1>
-      <p className="text-gray-700 mb-6">Last updated: 2024</p>
+      <p className="text-gray-700 mb-6">Last updated: November 4, 2024</p>
       <p className="text-gray-700 mb-4">
         At Kick&CO Synergy, accessible from <a href="https://www.kickandcosynergy.com" className="text-blue-500 underline">https://www.kickandcosynergy.com</a>, we are committed to protecting and respecting your privacy. This Privacy Policy explains how we collect, use, disclose, and safeguard your information when you visit our website.
+      </p>
+      <p className="text-gray-700 mb-4">
+        In this privacy policy, references to “Kick&CO Synergy,” “us,” “we,” or “our” are all references to Kick&CO Synergy.
       </p>
       <p className="text-gray-700 mb-4">
         Please read this Privacy Policy carefully. If you do not agree with the terms of this Privacy Policy, please do not access the site.

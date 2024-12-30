@@ -1,4 +1,4 @@
-import React, { useEffect } from "react";
+import React, { useEffect } from 'react';
 import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
 import ReactGA from 'react-ga4'; // Ensure you use the right package for GA4
 import Navbar from "./Components/Navbar/Navbar";
@@ -86,10 +86,37 @@ import HelpClientChoose from "./Components/Ktn/Afroprenuership/HelpClientChoose"
 import TellYourStoryAfro from "./Components/Ktn/Afroprenuership/TellYourStoryAfro";
 import PrivacyPolicy from "./Components/PrivacyPolicy/PrivacyPolicy";
 import EffectiveTips from "./Components/Ktn/Afroprenuership/EffectiveTips";
+import ReadingGhostwriters from "./Components/Ktn/Afroprenuership/ReadingGhostwriters";
+import CreateLongTermClient from "./Components/Ktn/Afroprenuership/CreateLongTermClient";
+import TurningClient from './Components/Ktn/Afroprenuership/TurningClient';
+import OvercomeAnxiety from './Components/Ktn/Afroprenuership/OvercomeAnxiety';
+import EarnMoreMoney from './Components/Ktn/Afroprenuership/EarnMoreMoney';
+import GhostwritingOffer from './Components/Ktn/Afroprenuership/GhostwritingOffer';
+import HelpGhostwriters from './Components/Ktn/Afroprenuership/HelpGhostwriters';
+import TopExecutive from './Components/Ktn/Afroprenuership/TopExecutive';
+import BestSelling from './Components/Ktn/Afroprenuership/BestSelling';
+import TenSigns from './Components/Ktn/Afroprenuership/TenSigns';
+import IdeaPublishing from './Components/Ktn/Afroprenuership/IdeaPublishing';
+import SuccessPartnered from './Components/Ktn/Afroprenuership/SuccessPartnered';
+// import NewsletterModal from './Components/Newsletter/Newsletter';
 
 
 const TRACKING_ID = "G-QHY6FFWDGP";
 function App() {
+
+  // const [isModalOpen, setIsModalOpen] = useState(false);
+
+
+  // useEffect(() => {
+  //   // Trigger this effect only once when the component is mounted
+  //   console.log('Page loaded, showing the modal');
+  //   setIsModalOpen(true);
+  // }, []);  // The empty dependency array makes sure this effect runs only once after the initial render
+
+  // const closeModal = () => {
+  //   setIsModalOpen(false);
+  // };
+
   useEffect(() => {
     // Initialize ReactGA with your tracking ID
     ReactGA.initialize(TRACKING_ID);
@@ -111,10 +138,12 @@ function App() {
       window.removeEventListener('popstate', () => handlePageView(window.location));
     };
   }, []);
+  
 
   return (
     <Router>
       <Navbar />
+      {/* <NewsletterModal isOpen={isModalOpen} onClose={closeModal} /> */}
       <Routes>
         <Route path="/" exact element={<Home />} />
         <Route path="/readktn" exact element={<ReadKtn />} />
@@ -430,6 +459,85 @@ function App() {
           path="/ktn/afroprenuership/expert-tips-to-publicize-your-book"
           exact
           element={<EffectiveTips />}
+        />{" "}
+
+        
+<Route
+          path="/ktn/afroprenuership/why-reading-is-important-for-ghostwriters"
+          exact
+          element={<ReadingGhostwriters />}
+        />{" "}
+
+
+        
+<Route
+          path="/ktn/afroprenuership/how-to-create-long-term-client-relationships-as-a-ghostwriter"
+          exact
+          element={<CreateLongTermClient />}
+        />{" "}
+
+
+<Route
+          path="/ktn/afroprenuership/turning-client-feedback-into-success"
+          exact
+          element={<TurningClient />}
+        />{" "}
+
+
+
+<Route
+          path="/ktn/afroprenuership/how-ghostwriters-can-overcome-anxiety-when-sending-their-first-pitch"
+          exact
+          element={<OvercomeAnxiety />}
+        />{" "}
+
+        
+<Route
+          path="/ktn/afroprenuership/seven-proven-strategies-to-earn-more-money-as-a-ghostwriter"
+          exact
+          element={<EarnMoreMoney />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/how-to-create-a-tempting-ghostwriting-offer"
+          exact
+          element={<GhostwritingOffer />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/how-a-ghostwriter-can-help-you-establish-thought-leadership-through-a-book"
+          exact
+          element={<HelpGhostwriters />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/why-top-executives-choose-ghostwriters"
+          exact
+          element={<TopExecutive />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/the-secret-to-a-bestselling-book"
+          exact
+          element={<BestSelling />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/ten-signs-youre-prepared-to-hire-a-ghostwriter"
+          exact
+          element={<TenSigns />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/from-idea-to-publishing-what-to-expect-when-you-work-with a-ghostwriter"
+          exact
+          element={<IdeaPublishing />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/three-success-stories-of-entrepreneurs-who-partnered-with-ghostwriters"
+          exact
+          element={<SuccessPartnered />}
         />{" "}
 
 

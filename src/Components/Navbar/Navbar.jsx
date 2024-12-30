@@ -13,6 +13,10 @@ const Navbar = () => {
   const [hoverCopywriting, setHoverCopywriting] = useState(false);
   const [hoverMarketing, setHoverMarketing] = useState(false);
 
+  console.log(hoverGhostwriting)
+  console.log(hoverCopywriting)
+  console.log(hoverMarketing)
+
   useEffect(() => {
     setNavbarSlideIn(true); // Trigger the slide-in effect on component mount
 
@@ -40,13 +44,17 @@ const Navbar = () => {
     }
   }, [isMobileMenuOpen]);
 
-  const navbarClasses = showLinksNavbar
-    ? "bg-[#14143a] p-4 fixed w-full z-10 top-16 transition-opacity duration-300 ease-in-out"
-    : "bg-[#14143a] p-4 fixed w-full z-10 top-16 opacity-0 pointer-events-none";
+  const navbarClasses = showLinksNavbar || isMobileMenuOpen
+  ? "bg-[#14143a] p-4 fixed w-full z-10 top-16 transition-opacity duration-300 ease-in-out"
+  : "bg-[#14143a] p-4 fixed w-full z-10 top-16 opacity-0 pointer-events-none";
 
-  const toggleMobileMenu = () => {
-    setIsMobileMenuOpen(!isMobileMenuOpen);
-  };
+const toggleMobileMenu = () => {
+  setIsMobileMenuOpen(!isMobileMenuOpen);
+  if (!isMobileMenuOpen) {
+    setShowLinksNavbar(true); // Show navbar when menu opens
+  }
+};
+
 
   return (
     <div>
@@ -132,7 +140,7 @@ const Navbar = () => {
                 >
                   Professional Ghostwriting
                 </NavLink>
-                {hoverGhostwriting && (
+                {/* {hoverGhostwriting && (
                   <div className="absolute top-6 left-0 bg-[#14143a] rounded-md shadow-lg p-4">
                     <NavLink
                       to="/fiction"
@@ -189,7 +197,7 @@ const Navbar = () => {
                       Thought leadership
                     </NavLink>
                   </div>
-                )}
+                )} */}
               </div>
               <div
                 className="relative"
@@ -206,7 +214,7 @@ const Navbar = () => {
                 >
                   Persuasive Copywriting
                 </NavLink>
-                {hoverCopywriting && (
+                {/* {hoverCopywriting && (
                   <div className="absolute top-6 left-0 bg-[#14143a] text-white rounded-md shadow-lg p-4">
                     <NavLink
                       to="/email-outreach"
@@ -227,7 +235,7 @@ const Navbar = () => {
                       Social media
                     </NavLink>
                   </div>
-                )}
+                )} */}
               </div>
               <div
                 className="relative"
@@ -244,7 +252,7 @@ const Navbar = () => {
                 >
                   Marketing and Public Relations
                 </NavLink>
-                {hoverMarketing && (
+                {/* {hoverMarketing && (
                   <div className="absolute top-6 left-0 bg-[#14143a] rounded-md shadow-lg p-4">
                     <NavLink
                       to="/brand-strategy"
@@ -259,7 +267,7 @@ const Navbar = () => {
                       Video Production
                     </NavLink>
                   </div>
-                )}
+                )} */}
               </div>
               <NavLink
                 to="/readktn"

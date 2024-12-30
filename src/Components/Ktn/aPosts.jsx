@@ -33,8 +33,104 @@ import KLFGB from "../../Images/blogpics/afroprenueship/KLFGB.webp";
 import HCCBPP from "../../Images/blogpics/afroprenueship/HCCBPP.webp";
 import TYSTPG from "../../Images/blogpics/afroprenueship/TYSTPG.webp";
 import TIP from "../../Images/blogpics/afroprenueship/TIP.webp";
+import WRIG from "../../Images/blogpics/afroprenueship/WRIG.webp";
+import CLTCR from "../../Images/blogpics/afroprenueship/CLTCR.webp";
+import TCFIS from "../../Images/blogpics/afroprenueship/TCFIS.webp";
+import HGCOA from "../../Images/blogpics/afroprenueship/HGCOA.webp";
+import SSTEM from "../../Images/blogpics/afroprenueship/SSTEM.webp";
+import CATGO from "../../Images/blogpics/afroprenueship/CATGO.webp";
+import ETLTAB from "../../Images/blogpics/afroprenueship/ETLTAB.webp";
+import WTECG from "../../Images/blogpics/afroprenueship/WTECG.webp";
+import STABB from "../../Images/blogpics/afroprenueship/STABB.webp";
+import TSYPT from "../../Images/blogpics/afroprenueship/TSYPT.webp";
+import WTEWY from "../../Images/blogpics/afroprenueship/WTEWY.webp";
+import TSSO from "../../Images/blogpics/afroprenueship/TSSO.webp";
 
 const aPosts = [
+  {
+    title:
+      "3 Success Stories of Entrepreneurs Who Partnered With Ghostwriters",
+    date: "December 27, 2024",
+    image: TSSO,
+    url: "/ktn/afroprenuership/three-success-stories-of-entrepreneurs-who-partnered-with-ghostwriters",
+  },
+  {
+    title:
+      "From Idea to Publishing- What to Expect When you Work With a Ghostwriter",
+    date: "December 20, 2024",
+    image: WTEWY,
+    url: "/ktn/afroprenuership/from-idea-to-publishing-what-to-expect-when-you-work-with a-ghostwriter",
+  },
+  {
+    title:
+      "Ready to Publish- 10 Signs You're Prepared to Hire a Ghostwriter",
+    date: "December 13, 2024",
+    image: TSYPT,
+    url: "/ktn/afroprenuership/ten-signs-youre-prepared-to-hire-a-ghostwriter",
+  },
+  {
+    title:
+      "The Secret to a Bestselling Book in 2025: Why CEOs Choose to Work with Ghostwriters",
+    date: "December 06, 2024",
+    image: STABB,
+    url: "/ktn/afroprenuership/the-secret-to-a-bestselling-book",
+  },
+  {
+    title:
+      "Why Top Executives Choose Ghostwriters",
+    date: "November 29, 2024",
+    image: WTECG,
+    url: "/ktn/afroprenuership/why-top-executives-choose-ghostwriters",
+  },
+  {
+    title:
+      "How a Ghostwriter Can Help You Establish Thought Leadership Through a Book",
+    date: "November 22, 2024",
+    image: ETLTAB,
+    url: "/ktn/afroprenuership/how-a-ghostwriter-can-help-you-establish-thought-leadership-through-a-book",
+  },
+  {
+    title:
+      "How to Create A Tempting Ghostwriting Offer",
+    date: "November 15, 2024",
+    image: CATGO,
+    url: "/ktn/afroprenuership/how-to-create-a-tempting-ghostwriting-offer",
+  },
+  {
+    title:
+      "7 Proven Strategies To Earn More Money As A Ghostwriter",
+    date: "November 08, 2024",
+    image: SSTEM,
+    url: "/ktn/afroprenuership/seven-proven-strategies-to-earn-more-money-as-a-ghostwriter",
+  },
+  {
+    title:
+      "How Ghostwriters Can Overcome Anxiety When Sending Their First Pitch",
+    date: "November 01, 2024",
+    image: HGCOA,
+    url: "/ktn/afroprenuership/how-ghostwriters-can-overcome-anxiety-when-sending-their-first-pitch",
+  },
+  {
+    title:
+      "Turning Client Feedback into Success: Essential Tips for Ghostwriters",
+    date: "October 25, 2024",
+    image: TCFIS,
+    url: "/ktn/afroprenuership/turning-client-feedback-into-success",
+  },
+  {
+    title:
+      "How to Create Long-Term Client Relationships as a Ghostwriter",
+    date: "October 18, 2024",
+    image: CLTCR,
+    url: "/ktn/afroprenuership/how-to-create-long-term-client-relationships-as-a-ghostwriter",
+  },
+  {
+    title:
+      "Why Reading Is Important for Ghostwriters",
+    date: "October 11, 2024",
+    image: WRIG,
+    url: "/ktn/afroprenuership/why-reading-is-important-for-ghostwriters",
+  },
   {
     title:
       "Expert Tips to Publicize Your Book Effectively with a Ghostwriter",

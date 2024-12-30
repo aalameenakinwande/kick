@@ -3,6 +3,7 @@ import MarketingImage from "../../../Images/pages/marketingPage.webp";
 import Rebecca from "../../../Images/testimonialpics/rebecca.webp";
 import Eze from "../../../Images/testimonialpics/eze.webp";
 import Ag from "../../../Images/testimonialpics/ag.webp";
+import MarketingServices from "./MarketingServices";
 
 const testimonials = [
   
@@ -108,6 +109,8 @@ const Marketing = () => {
           </div>
         </div>
       </div>
+
+      <MarketingServices />
 
 
       <div className="max-w-[1600px] mx-auto py-12">

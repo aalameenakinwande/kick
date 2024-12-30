@@ -1,38 +1,41 @@
 const SidebarPostsConts = [
   {
-    title: "Why Your Story Matters: How Ghostwriting Can Bring Your Life to the Page",
-    date: "September 27, 2024",
-    url: "/ktn/afroprenuership/tell-your-story-the-power-of-ghostwriting",
+    title: "From Idea to Publishing- What to Expect When you Work With a Ghostwriter",
+    date: "December 20, 2024",
+    url: "/ktn/afroprenuership/from-idea-to-publishing-what-to-expect-when-you-work-with a-ghostwriter",
   },
   {
-    title: "How to Help Clients Choose the Best Publishing Path: A Comprehensive Guide for Ghostwriters",
-    date: "September 20, 2024",
-    url: "/ktn/afroprenuership/how-to-help-clients-choose-the-best-publishing-path",
+    title: "Ready to Publish- 10 Signs You're Prepared to Hire a Ghostwriter",
+    date: "December 13, 2024",
+    url: "/ktn/afroprenuership/ten-signs-youre-prepared-to-hire-a-ghostwriter",
   },
   {
-    title: "Key Lessons to Learn from Famous Ghostwritten Books",
-    date: "September 13, 2024",
-    url: "/ktn/afroprenuership/key-lessons-from-famous-ghostwritten-books",
-  },  {
-    title: "Ghostwriting for Authors: Turning Ideas into Bestsellers",
-    date: "August 02, 2024",
-    url: "/ktn/afroprenuership/ghostwriting-for-authors",
+    title: "The Secret to a Bestselling Book in 2025: Why CEOs Choose to Work with Ghostwriters",
+    date: "December 06, 2024",
+    url: "/ktn/afroprenuership/the-secret-to-a-bestselling-book",
   },
   {
-    title: "Writing a Book is Great for Your Business",
-    date: "September 06, 2024",
-    url: "/ktn/afroprenuership/writing-a-book-is-great-for-your-business",
-  },
-  {
-    title: "Top Skills Every Ghostwriter Should Have",
-    date: "August 30, 2024",
-    url: "/ktn/afroprenuership/top-skill-every-ghostwriter-should-have",
-  },  {
-    title: "5 Signs You Need a Ghostwriter for Your Next Book",
-    date: "August 23, 2024",
-    url: "/ktn/afroprenuership/five-signs-ghostwriters-need",
+    title: "Why Top Executives Choose Ghostwriters",
+    date: "November 29, 2024",
+    url: "/ktn/afroprenuership/why-top-executives-choose-ghostwriters",
   },
 
+  {
+    title: "How a Ghostwriter Can Help You Establish Thought Leadership Through a Book",
+    date: "November 22, 2024",
+    url: "/ktn/afroprenuership/how-a-ghostwriter-can-help-you-establish-thought-leadership-through-a-book",
+  },
+
+  {
+    title: "How to Create A Tempting Ghostwriting Offerr",
+    date: "November 15, 2024",
+    url: "/ktn/afroprenuership/how-to-create-a-tempting-ghostwriting-offer",
+  },
+  {
+    title: "7 Proven Strategies To Earn More Money As A Ghostwriter",
+    date: "November 08, 2024",
+    url: "/ktn/afroprenuership/seven-proven-strategies-to-earn-more-money-as-a-ghostwriter",
+  },
 
 ];
 
