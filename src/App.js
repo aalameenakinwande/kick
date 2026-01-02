@@ -1,10 +1,13 @@
-import React, { useEffect } from 'react';
-import { BrowserRouter as Router, Route, Routes } from "react-router-dom";
-import ReactGA from 'react-ga4'; // Ensure you use the right package for GA4
-import Navbar from "./Components/Navbar/Navbar";
-import Contact from "./Components/Contact/Contact";
+import React, { useEffect } from "react";
+import "@fontsource/roboto-flex";
+import { BrowserRouter as Router, Route, Routes, useLocation } from "react-router-dom";
+import ReactGA from "react-ga4";
+import Nav from "./Components/Navbar/Nav";
 import ReadKtn from "./Components/Ktn/ReadKtn";
-import Home from "./Components/Home/Home";
+import Home from "./Components/Home/NewHome/Home";
+import PrivacyPolicy from "./Components/PrivacyPolicy/PrivacyPolicy";
+import Footer from "./Components/Home/NewHome/Footer";
+import CookieBanner from "./Components/Cookie/CookieBanner";
 import CusttomerCentricMarketing from "./Components/Ktn/ThoughtsToChop/CusttomerCentricMarketing";
 import PracticalStrategies from "./Components/Ktn/ThoughtsToChop/PracticalStrategies";
 import OvercomingImposterSyndrome from "./Components/Ktn/ThoughtsToChop/OvercomingImposterSyndrome";
@@ -49,30 +52,12 @@ import OvercomeImposterSyndromeAfro from "./Components/Ktn/Afroprenuership/Overc
 import TalentLeverage from "./Components/Ktn/Afroprenuership/TalentLeverage";
 import BillClientsAfro from "./Components/Ktn/Afroprenuership/BillClientsAfro";
 import DontNiche from "./Components/Ktn/Afroprenuership/DontNiche";
-import Footer from "./Components/Footer/Footer";
 import FAQ from "./Components/Faq/Faq";
-import VideoContentEditing from "./Components/Services/Marketing/VideoContentEditing";
-import BrandStrategy from "./Components/Services/Marketing/BrandStrategy";
-import Marketing from "./Components/Services/Marketing/Marketing";
-import Copywriting from "./Components/Services/Copywriting/Copywriting";
-import EmailOutreach from "./Components/Services/Copywriting/EmailOutreach";
-import WebsiteContent from "./Components/Services/Copywriting/WebsiteContent";
-import SocialMediaContent from "./Components/Services/Copywriting/SocialMediaContent";
-import ThoughtLeadershipPieces from "./Components/Services/Ghostwriting/ThoughtLeadershipPieces";
-import MemiorBiography from "./Components/Services/Ghostwriting/MemiorBiography";
-import GeneralNonFriction from "./Components/Services/Ghostwriting/GeneralNonFriction";
-import BusinessBooks from "./Components/Services/Ghostwriting/BusinessBooks";
-import BlogContent from "./Components/Services/Ghostwriting/BlogContent";
-import Speeches from "./Components/Services/Ghostwriting/Speeches";
-import SelfHelp from "./Components/Services/Ghostwriting/SelfHelp";
-import Fiction from "./Components/Services/Ghostwriting/Fiction";
-import Ghostwriting from "./Components/Services/Ghostwriting/Ghostwriting";
 import EffectivelyGhostwriter from "./Components/Ktn/Afroprenuership/EffectivelyGhostwriter";
 import HighValueClients from "./Components/Ktn/Afroprenuership/HighValueClients";
 import GhostwriteSeoContent from "./Components/Ktn/Afroprenuership/GhostwriteSeoContent";
 import OvercomeWritersBlock from "./Components/Ktn/Afroprenuership/OvercomeWritersBlock";
 import EstablishYourself from "./Components/Ktn/Afroprenuership/EstablishYourself";
-import Childrens from "./Components/Services/Ghostwriting/Childrens";
 import HighPerformanceTeam from "./Components/Ktn/Afroprenuership/HighPerformanceTeam";
 import GhostwritingForAuthors from "./Components/Ktn/Afroprenuership/GhostwritingForAuthors";
 import PricingPage from "./Components/Pricing/PricingPage";
@@ -84,7 +69,6 @@ import WritingABook from "./Components/Ktn/Afroprenuership/WritingABook";
 import KeyLessons from "./Components/Ktn/Afroprenuership/KeyLessons";
 import HelpClientChoose from "./Components/Ktn/Afroprenuership/HelpClientChoose";
 import TellYourStoryAfro from "./Components/Ktn/Afroprenuership/TellYourStoryAfro";
-import PrivacyPolicy from "./Components/PrivacyPolicy/PrivacyPolicy";
 import EffectiveTips from "./Components/Ktn/Afroprenuership/EffectiveTips";
 import ReadingGhostwriters from "./Components/Ktn/Afroprenuership/ReadingGhostwriters";
 import CreateLongTermClient from "./Components/Ktn/Afroprenuership/CreateLongTermClient";
@@ -98,57 +82,101 @@ import BestSelling from './Components/Ktn/Afroprenuership/BestSelling';
 import TenSigns from './Components/Ktn/Afroprenuership/TenSigns';
 import IdeaPublishing from './Components/Ktn/Afroprenuership/IdeaPublishing';
 import SuccessPartnered from './Components/Ktn/Afroprenuership/SuccessPartnered';
-// import NewsletterModal from './Components/Newsletter/Newsletter';
+import Career from "./Components/Career/Career";
+import GhostwriterScaling from "./Components/Ktn/Afroprenuership/GhostwriterScaling";
+import ExecutiveEnchance from "./Components/Ktn/Afroprenuership/ExecutiveEnchance";
+import ShortForm from "./Components/Ktn/Afroprenuership/ShortForm";
+import StrongerBrand from "./Components/Ktn/Afroprenuership/StrongerBrand";
+import MediaExecutive from "./Components/Ktn/Afroprenuership/MediaExecutive";
+import HumanCenteredMarketing from "./Components/Ktn/Afroprenuership/HumanCenteredMarketing";
+import LeadershipBranding from "./Components/Ktn/Afroprenuership/LeadershipBranding";
+import SeoThought from "./Components/Ktn/Afroprenuership/SeoThought";
+import SmartExecutive from "./Components/Ktn/Afroprenuership/SmartExecutive";
+import ScrollToTop from "./ScrollToTop";
+import BusinessOpportunities from "./Components/Ktn/Afroprenuership/BusinessOpportunities";
+import DataDriven from "./Components/Ktn/Afroprenuership/DataDriven";
+import ProfitablePersonal from "./Components/Ktn/Afroprenuership/ProfitablePersonal";
+import BestLeaders from "./Components/Ktn/Afroprenuership/BestLeaders";
+import EmailCampaign from "./Components/Ktn/Afroprenuership/EmailCampaign";
+import OnlineCourse from "./Components/Ktn/Afroprenuership/OnlineCourse";
+import CommonMistakes from "./Components/Ktn/Afroprenuership/CommonMistakes";
+import BestEfforts from "./Components/Ktn/Afroprenuership/BestEfforts";
+import StoryImpact from "./Components/Ktn/Afroprenuership/StoryImpact";
+import OverStress from "./Components/Ktn/Afroprenuership/OverStress";
+import GoodCommunicator from "./Components/Ktn/Afroprenuership/GoodCommunicator";
+import BoostBrand from "./Components/Ktn/Afroprenuership/BoostBrand";
+import AdsConverting from "./Components/Ktn/Afroprenuership/AdsConverting";
+import BrandingStrategies from "./Components/Ktn/Afroprenuership/BrandingStrategies";
+import MasteringContext from "./Components/Ktn/Afroprenuership/MasteringContext";
+import KtnPlus from "./Components/Ktn/KtnPlus";
+import CustomerEngagement from "./Components/Ktn/Afroprenuership/CustomerEngagement";
+import CeoNeeds from "./Components/Ktn/Afroprenuership/CeoNeeds";
+import ContactPage from "./Components/Contact/ContactPage";
+import ContentEcosystem from "./Components/Ktn/Afroprenuership/ContentEcosystem";
+import KickForm from "./Components/KtnForm/KickForm";
+// import NewKtnPage from "./Components/NewKtnPage/NewKtnPage";
+import NotFound from "./NotFound";
+
 
 
 const TRACKING_ID = "G-QHY6FFWDGP";
+
 function App() {
-
-  // const [isModalOpen, setIsModalOpen] = useState(false);
-
-
-  // useEffect(() => {
-  //   // Trigger this effect only once when the component is mounted
-  //   console.log('Page loaded, showing the modal');
-  //   setIsModalOpen(true);
-  // }, []);  // The empty dependency array makes sure this effect runs only once after the initial render
-
-  // const closeModal = () => {
-  //   setIsModalOpen(false);
-  // };
-
+  // Initialize ReactGA and track page views
   useEffect(() => {
-    // Initialize ReactGA with your tracking ID
     ReactGA.initialize(TRACKING_ID);
-    // Send a pageview event to Google Analytics on component mount
-    ReactGA.send({ hitType: "pageview", page: window.location.pathname });
   }, []);
 
-  useEffect(() => {
-    const handlePageView = (location) => {
+  const usePageTracking = () => {
+    const location = useLocation();
+
+    useEffect(() => {
       ReactGA.send({ hitType: "pageview", page: location.pathname });
-    };
+    }, [location]);
+  };
 
-    // Track page views on route changes
-    handlePageView(window.location);
+  const AppContent = () => {
+    usePageTracking();
 
-    // Listen to route changes
-    window.addEventListener('popstate', () => handlePageView(window.location));
-    return () => {
-      window.removeEventListener('popstate', () => handlePageView(window.location));
-    };
-  }, []);
-  
 
-  return (
-    <Router>
-      <Navbar />
-      {/* <NewsletterModal isOpen={isModalOpen} onClose={closeModal} /> */}
-      <Routes>
-        <Route path="/" exact element={<Home />} />
-        <Route path="/readktn" exact element={<ReadKtn />} />
-        <Route path="/contact-us" exact element={<Contact />} />
-        <Route
+
+   
+
+const location = useLocation();
+const pathname = location.pathname;
+
+const shouldShowNavbar =
+  !pathname.startsWith("/detail/") &&
+  pathname !== "/ktn" &&
+  pathname !== "/newktn";
+
+
+    return (
+      <div>
+        <ScrollToTop />
+        {/* Add Custom Cursor */}
+        {/* Navbar is always visible */}
+           {shouldShowNavbar && <Nav />}
+
+        {/* Define Routes for specific pages */}
+        <Routes>
+                   {/* <Route path="/ktn/insights" element={<BlogPage />} />
+        <Route path="/ktn/insights/:slug" element={<SingleBlogPage />} /> */}
+
+
+
+          <Route path="/home" element={<Home />} />
+          <Route path="/" element={<Home />} />
+          <Route path="/insights" exact element={<ReadKtn />} />
+          <Route path="/ktn" exact element={<KtnPlus />} />
+          
+                    {/* <Route path="/newktn" exact element={<NewKtnPage />} /> */}
+
+
+          <Route path="/contact-us" exact element={<ContactPage />} />
+          <Route path="/privacy-policy" exact element={<PrivacyPolicy />} />
+          <Route path="/career" exact element={<Career />} />
+          <Route
           path="/ktn/thought-to-chop/customer-centric-marketing"
           exact
           element={<CusttomerCentricMarketing />}
@@ -539,62 +567,214 @@ function App() {
           exact
           element={<SuccessPartnered />}
         />{" "}
+<Route
+          path="/ktn/afroprenuership/the-power-of-short-form-video-content-in-building-your-personal-brand"
+          exact
+          element={<ShortForm />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/how-empathy-can-help-build-you-a-stronger-brand"
+          exact
+          element={<StrongerBrand />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/social-media-for-executives"
+          exact
+          element={<MediaExecutive />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/human-centered-marketing"
+          exact
+          element={<HumanCenteredMarketing />}
+        />{" "}
+        
+        <Route
+          path="/ktn/afroprenuership/the-future-of-content-marketing-in-leadership-branding"
+          exact
+          element={<LeadershipBranding />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/seo-for-thought-leaders"
+          exact
+          element={<SeoThought />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/the-role-of-ghostwriting-in-scaling-thought-leadership"
+          exact
+          element={<GhostwriterScaling />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/how-executives-can-enhance-investor-relations-through-effective-communication"
+          exact
+          element={<ExecutiveEnchance />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/how-smart-executives-expand-their-influence-without-burnout"
+          exact
+          element={<SmartExecutive />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/creating-new-business-opportunities-through-personal-branding"
+          exact
+          element={<BusinessOpportunities />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/the-power-of-data-driven-communication-in-executive-decision-making"
+          exact
+          element={<DataDriven />}
+        />{" "}
+
+        
+<Route
+          path="/ktn/afroprenuership/how-to-build-a-profitable-personal-brand-from-nothing"
+          exact
+          element={<ProfitablePersonal />}
+        />{" "}
+
+
+        
+<Route
+          path="/ktn/afroprenuership/how-the-best-leaders-own-their-digital-space-using-effective-communication"
+          exact
+          element={<BestLeaders />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/the-executives-guide-to-high-converting-email-campaigns"
+          exact
+          element={<EmailCampaign />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/turn-your-expertise-into-a-profitable-online-course"
+          exact
+          element={<OnlineCourse />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/common-mistakes-leaders-make-when-building-a-personal-brand"
+          exact
+          element={<CommonMistakes />}
+        />{" "}
+
+        
+<Route
+          path="/ktn/afroprenuership/why-your-personal-brand-isn’t-working-despite-your-best-efforts"
+          exact
+          element={<BestEfforts />}
+        />{" "}
+
+<Route
+          path="/ktn/afroprenuership/from-story-to-impact-how-transformational-storytelling-builds-authentic-thought-leadership"
+          exact
+          element={<StoryImpact />}
+        />{" "}
+<Route
+          path="/ktn/afroprenuership/how-to-build-a-powerful-personal-brand-without-burning-out-systems-over-stress"
+          exact
+          element={<OverStress />}
+        />{" "}
+{/*  */}
+
+
+<Route
+          path="/ktn/afroprenuership/why-being-a-good-communicator-is-not-enough-for-leadership-success"
+          exact
+          element={<GoodCommunicator />}
+        />{" "}
+
+
+<Route
+          path="/ktn/afroprenuership/how-to-find-your-ideal-audience-and-boost-your-brands-success"
+          exact
+          element={<BoostBrand />}
+        />{" "}
+
+
+<Route
+          path="/ktn/afroprenuership/why-your-ads-aren’t-converting-and-how-to-fix-it-with-better-ctas"
+          exact
+          element={<AdsConverting />}
+        />{" "}
+
+
+
+<Route
+          path="/ktn/afroprenuership/10-personal-branding-strategies-that-actually-work-in-2025"
+          exact
+          element={<BrandingStrategies />}
+        />{" "}
+
+
+        <Route
+          path="/ktn/afroprenuership/the-one-skill-that-separates-great-leaders-mastering-context-in-communication"
+          exact
+          element={<MasteringContext />}
+        />{" "}
+
+        
+        <Route
+          path="/ktn/afroprenuership/from-passive-to-proactive-how-smart-brands-are-redefining-customer-engagement-in-2025"
+          exact
+          element={<CustomerEngagement />}
+        />{" "}
+
+
+  <Route
+          path="/ktn/afroprenuership/why-every-ceo-needs-a-personal-brand-in-2025"
+          exact
+          element={<CeoNeeds />}
+        />{" "}
+
+
+ <Route
+          path="/ktn/afroprenuership/how-we-built-a-self-sustaining-content-ecosystem-for-a-US-founder"
+          exact
+          element={<ContentEcosystem />}
+        />{" "}
+
+
+
+
+
+          
 
 
 
         <Route path="/Faq" exact element={<FAQ />} />
-        <Route
-          path="/video-production"
-          exact
-          element={<VideoContentEditing />}
-        />{" "}
-        <Route path="/brand-strategy" exact element={<BrandStrategy />} />{" "}
-        <Route path="/marketing" exact element={<Marketing />} />
-        <Route path="/copywriting" exact element={<Copywriting />} />
-        <Route path="/email-outreach" exact element={<EmailOutreach />} />
-        <Route path="/website-content" exact element={<WebsiteContent />} />
-        <Route path="/social-media" exact element={<SocialMediaContent />} />
-        <Route path="/ghostwriting" exact element={<Ghostwriting />} />
-        <Route path="/fiction" exact element={<Fiction />} />
-        <Route path="/self-help" exact element={<SelfHelp />} />
-        <Route path="/children" exact element={<Childrens />} />
-        <Route path="/speeches" exact element={<Speeches />} />
-        <Route path="/blog-content" exact element={<BlogContent />} />
-        <Route path="/business-books" exact element={<BusinessBooks />} />
-        <Route
-          path="/general-nonfiction"
-          exact
-          element={<GeneralNonFriction />}
-        />
-        <Route
-          path="/memior-autobiograpghy"
-          exact
-          element={<MemiorBiography />}
-        />
-        <Route
-          path="/thought-leadership"
-          exact
-          element={<ThoughtLeadershipPieces />}
-        />
+
+        <Route path="/afropreneurship" exact element={<KickForm />} />
+     
 
 <Route
           path="/pricing"
           exact
           element={<PricingPage />}
         />
+                        <Route path="*" element={<NotFound />} />
+
         
-<Route
-          path="/privacy-policy"
-          exact
-          element={<PrivacyPolicy />}
-        />
-      </Routes>
+        </Routes>
+        <Footer />
+        {/* <NewsletterPopup /> */}
+        <CookieBanner />
 
+      </div>
+    );
+  };
 
-
-      
-
-      <Footer />
+  return (
+    <Router>
+      <AppContent />
     </Router>
   );
 }

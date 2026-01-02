@@ -1,0 +1,8 @@
+.kblog-scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.kblog-scroll {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

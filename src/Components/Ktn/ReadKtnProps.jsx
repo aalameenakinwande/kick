@@ -15,7 +15,7 @@ const ReadKtnProps = ({ blog }) => {
   const whatsappShareUrl = `https://api.whatsapp.com/send?text=${encodeURIComponent(title + ' ' + pageUrl)}`;
 
   return (
-    <div className="max-w-4xl mx-auto p-4 mt-20 md:mt-40 md:mb-10">
+    <div className="max-w-6xl mx-auto p-4 mt-20 md:mt-40 md:mb-10">
       {/* Category, Date, Mins Read */}
       <div className="flex items-center justify-between text-gray-500 mb-2">
         <div className="flex items-center space-x-2">

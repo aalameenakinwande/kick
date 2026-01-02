@@ -5,7 +5,7 @@ import { NavLink } from "react-router-dom";
 
 const SidebarPosts = () => {
   return (
-    <div className="bg-white rounded-lg shadow-md p-4">
+    <div className="bg-white rounded-lg shadow-md p-4 font-playfair">
       <h2 className="text-md md:text-xl font-bold mb-4">Featured Posts</h2>
       <ul>
         {SidebarPostsConts.map((post, index) => (

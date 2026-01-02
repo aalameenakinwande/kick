@@ -7,6 +7,7 @@ import ttcPost from "./ttcPost";
 import masPosts from "./masPosts";
 import aPosts from "./aPosts";
 import "./ReadKtn.css"; // Import the CSS file
+import HeaderImage from '../../Images/ktnLogo/bg-image.svg'
 
 const useScrollReveal = () => {
   const elementsRef = useRef([]);
@@ -74,28 +75,30 @@ const ReadKtn = () => {
   };
   
   return (
-    <div className="min-h-screen bg-gray-100 flex flex-col mt-14 md:mt-32">
-      <header className="bg-[#14143a] p-10 text-center text-white font-bold text-3xl">
-        <a
+    <div className="min-h-screen bg-gray-100 flex flex-col font-playfair">
+ <header
+      className="p-10 text-center text-white font-bold text-3xl bg-cover bg-center"
+      style={{ backgroundImage: `url(${HeaderImage})` }}
+    >        <a
           href="#thoughts-to-chop"
           onClick={() => scrollToRef(elementsRef.current[2])}
           className="text-gray-400 hover:text-white px-3 py-2 text-xs md:text-sm"
         >
-          Thoughts to chop
+        
         </a>{" "}
         <a
           href="#marketing-and-sales"
           onClick={() => scrollToRef(elementsRef.current[5])}
               className="text-gray-400 hover:text-white px-3 py-2 text-xs md:text-sm"
         >
-          Marketing and Sales
+        
         </a>{" "}
         <a
           href="#afroprenuership"
           onClick={() => scrollToRef(elementsRef.current[8])}
               className="text-gray-400 hover:text-white px-3 py-2 text-xs md:text-sm"
         >
-          Afroprenuership
+      
         </a>
       </header>
       <main className="flex-1 container max-w-7xl mx-auto p-4">
@@ -174,7 +177,7 @@ const ReadKtn = () => {
           />
         </div>
 
-        <p
+        {/* <p
           className="text-center mt-10"
           style={{ fontSize: "12px" }}
           ref={(el) => (elementsRef.current[11] = el)}
@@ -228,7 +231,7 @@ const ReadKtn = () => {
           that perfection as a peak is a fallacy that robs joy. We just create, we
           don’t complain. create an antithesis to our thesis if you object, we’d
           love to read you.
-        </p>
+        </p> */}
       </main>
     </div>
   );

@@ -1,0 +1,79 @@
+/* Page background */
+.app {
+  background-color: black;
+  min-height: 125vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.media-card {
+  transition: transform 0.3s ease;
+}
+
+.media-card:hover {
+  cursor: pointer;
+  transform: scale(1.02);
+}
+
+
+/* Grid layout with perspective */
+.media-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); /* increased from 160px */
+  gap: 1rem;
+  max-width: 1200px; /* optional: increase max-width to allow bigger cards */
+  transform: perspective(1200px) rotateX(30deg);
+  transform-style: preserve-3d;
+}
+
+
+/* Individual card styling */
+.media-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.6);
+  background-color: #222;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+.media-card:hover {
+  transform: scale(1.05);
+  box-shadow: 0 12px 24px rgba(0,0,0,0.8);
+}
+
+/* Image styling */
+.media-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* Title overlay (optional) */
+.media-title {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 0.5rem;
+  background: rgba(0,0,0,0.7);
+  color: #fff;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+
+
+
+@media (max-width: 768px) {
+  .media-grid {
+    grid-template-columns: repeat(2, 1fr);
+    transform: none; /* Optional: Remove perspective tilt on mobile for better usability */
+  }
+  .app {
+
+  padding-top: 125px;
+}
+}

@@ -1,0 +1,11 @@
+.reveal-word {
+  color: #555;
+  opacity: 0.2;
+  transition: all 0.6s ease;
+  display: inline-block;
+}
+
+.reveal-word.visible {
+  color: white;
+  opacity: 1;
+}

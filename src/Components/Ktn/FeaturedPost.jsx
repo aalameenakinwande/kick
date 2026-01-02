@@ -6,8 +6,8 @@ import { NavLink } from "react-router-dom";
 
 const FeaturedPost = () => {
   return (
-    <div className="bg-white rounded-lg shadow-md overflow-hidden">
-      <NavLink to="/ktn/afroprenuership/three-success-stories-of-entrepreneurs-who-partnered-with-ghostwriters">
+    <div className="bg-white rounded-lg shadow-md overflow-hidden font-playfair">
+      <NavLink to="/ktn/afroprenuership/how-we-built-a-self-sustaining-content-ecosystem-for-a-US-founder">
         <img
           src={FeaturedPostConts.image}
           alt={FeaturedPostConts.title}

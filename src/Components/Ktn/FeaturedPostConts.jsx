@@ -1,11 +1,11 @@
-import TSSO from "../../Images/blogpics/afroprenueship/TSSO.webp";
+import HWBASS from "../../Images/blogpics/afroprenueship/HWBASS.webp";
 
 const FeaturedPostConts = {
-  title: "3 Success Stories of Entrepreneurs Who Partnered With Ghostwriters",
-  date: "December 27, 2024",
+  title: "How We Built a Self-Sustaining Content Ecosystem for a U.S. Founder (and How You Can Too)",
+  date: "July  04, 2025",
   description:
-    "An article on a leading business platform posed the question: \"Why haven’t you written a book yet?\" It highlighted several renowned entrepreneurs who have authored books, implying that if they could find the time, so could you...",
-  image: TSSO,
+    "Are you constantly posting content on social media, watching your views and followers grow, yet wondering why it's not translating into leads, clients, or revenue? This is more common than you think...",
+  image: HWBASS,
   author: "Afropreneurship",
 };
 
