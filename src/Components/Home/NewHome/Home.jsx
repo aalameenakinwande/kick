@@ -55,7 +55,7 @@ const Home = () => {
       <Evolved />
       <Faq />
       <HomeBanner />
-      <IntereactNewsletter />
+      {/* <IntereactNewsletter /> */}
 
 
    </main>

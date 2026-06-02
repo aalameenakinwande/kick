@@ -113,16 +113,15 @@ const DesktopWorkflow = () => {
         >
           <FontAwesomeIcon icon={faArrowLeft} />
         </button>
-        <div className="flex space-x-2 mt-4">
-          {cards.map((_, index) => (
-            <div
-              key={index}
-              className={`h-1 ${
-                activeIndex === index ? "w-20 bg-[#1d3072]" : "w-4 bg-gray-400"
-              } transition-all rounded`}
-            ></div>
-          ))}
-        </div>
+      {/* PROGRESS LINE INDICATOR */}
+<div className="relative w-64 md:w-96 h-1.5 bg-white/20 rounded-full mt-6">
+  <div
+    className="h-1.5 bg-[#D7CC50] rounded-full transition-all duration-500"
+    style={{
+      width: `${((activeIndex + 1) / cards.length) * 100}%`,
+    }}
+  ></div>
+</div>
         <button
           onClick={nextSlide}
           className="bg-[#1d3072] text-white hover:text-black hover:bg-white px-4 py-2 rounded-md shadow-md z-10"

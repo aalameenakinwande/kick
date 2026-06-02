@@ -35,9 +35,9 @@ import React from "react";
 import ktnLogoWhite from "../../Images/ktnLogo/ktnplus_yt.png";
 
 const messages = [
-  "New Podcast Episode out now",
+  " NEW Afropreneurship episode out now on YouTube",
 
-    "Let Me Confess, an Afropreneurship special, out on Christmas day",
+   
 
 ];
 

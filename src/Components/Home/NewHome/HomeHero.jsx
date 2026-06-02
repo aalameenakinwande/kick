@@ -23,9 +23,17 @@ const HomeHero = () => {
       }}
     >
       <div data-aos="fade-up" className="text-white">
-        <h1 className="text-3xl md:text-5xl lg:text-8xl font-bold mb-10 max-w-6xl mx-auto mt-10 md:mt-0">
+        {/* <h1 className="text-3xl md:text-5xl lg:text-8xl font-bold mb-10 max-w-6xl mx-auto mt-10 md:mt-0">
           Executive Marketing and Communication for Market Leaders{" "}
-        </h1>
+        </h1> */}
+
+<h1 className="text-3xl md:text-5xl lg:text-8xl font-bold mb-10 max-w-8xl mx-auto mt-10 md:mt-0">
+  Digital marketing infrastructure {" "}
+  <br className="hidden lg:block" />
+  for market leaders
+</h1>
+
+
         <p className="text-lg md:text-xl lg:text-3xl mb-12 max-w-4xl mx-auto">
           Industry leaders shape markets with narrative. We engineer the
           strategy, systems, and content behind their voice.{" "}

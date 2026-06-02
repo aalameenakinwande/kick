@@ -16,26 +16,30 @@ export default function KtnPlusSignalRoom() {
   }, []);
 
   // Sample data with links
+
+  const CHANNEL_LINK = "https://www.youtube.com/@kickthenarrative";
+
   const events = {
     previous: [
+      { 
+        title: "Narrative Engineering", 
+        date: "April 5, 2025", 
+        image: NarrativeEngineering, 
+        link: CHANNEL_LINK
+      },
       { 
         title: "Your Seven-Figure Story", 
         date: "July 25, 2025", 
         image: EventFlyer, 
-        link: "" 
+        link: CHANNEL_LINK
       },
       { 
         title: "Open Season", 
         date: "April 5, 2025", 
         image: OpenSeason, 
-        link: "https://www.youtube.com/watch?v=oKn5X5MvIgM&t=3s" 
+        link: CHANNEL_LINK
       },
-         { 
-        title: "Narrative Engineering", 
-        date: "April 5, 2025", 
-        image: NarrativeEngineering, 
-        link: "" 
-      },
+         
     ],
   };
 
@@ -121,7 +125,7 @@ Community Resources        </p> */}
       <h3 className="font-bold text-xl">{item.title}</h3>
       {item.title === "Narrative Engineering" ? (
         <p className="text-sm lg:text-lg text-red-500 font-semibold animate-pulse">
-          LIVE SOON
+          LIVE WEEKLY
         </p>
       ) : (
         <p className="text-sm text-gray-300">{item.date}</p>

@@ -42,19 +42,27 @@ const KBlog = () => {
 
           {/* TEXT AT TOP */}
           <div className="pt-24">
-            <h1 className="text-2xl md:text-6xl lg:text-6xl font-bold leading-tight">
+            {/* <h1 className="text-2xl md:text-6xl lg:text-6xl font-bold leading-tight">
     
 
-              Kick’s   <span className="text-red-600">Afropreneurship</span> 
-            </h1>
+              Work Stories   
+            </h1> */}
 
-            <h2 className="mt-2 lg:mt-4 text-xl md:text-4xl lg:text-6xl font-bold leading-tight">
-              Documenting Modern Enterprise
+            <h2 className="mt-2 lg:mt-4 mb-10 text-xl md:text-4xl lg:text-6xl font-bold leading-tight">
+           <span className="text-red-600">Afropreneurship</span> 
             </h2>
+             <div className="mt-auto pb-20 flex flex-col md:flex-row gap-4 items-start">
+            <a
+              href="/afropreneurship"
+              className="w-full md:w-auto text-center md:text-left bg-red-600 hover:bg-red-700 text-white font-semibold text-xs md:text-base px-8 py-3 lg:px-10 lg:py-5 xl:text-xl rounded-full transition transform hover:scale-105"
+            >
+              FEATURE
+            </a>
+</div>
           </div>
 
           {/* BUTTONS AT BOTTOM */}
-          <div className="mt-auto pb-20 flex flex-col md:flex-row gap-4 items-start">
+          {/* <div className="mt-auto pb-20 flex flex-col md:flex-row gap-4 items-start">
             <a
               href="/afropreneurship"
               className="w-full md:w-auto text-center md:text-left bg-red-600 hover:bg-red-700 text-white font-semibold text-xs md:text-base px-8 py-3 lg:px-10 lg:py-5 xl:text-xl rounded-full transition transform hover:scale-105"
@@ -67,8 +75,8 @@ const KBlog = () => {
               className="w-full md:w-auto text-center md:text-left bg-red-600 hover:bg-red-700 text-white font-semibold text-xs md:text-base px-8 py-3 lg:px-10 lg:py-5 xl:text-xl rounded-full transition transform hover:scale-105"
             >
               INSIGHTS
-            </a>
-          </div>
+            </a> 
+          </div> */}
 
         </div>
       </div>

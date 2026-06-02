@@ -104,18 +104,15 @@ const MobileWorkflow = () => {
         >
           <FontAwesomeIcon icon={faArrowLeft} />
         </button>
-        <div className="flex space-x-2 mt-4">
-          {cardsData.map((_, index) => (
-            <div
-              key={index}
-              className={`h-1 ${
-                activeIndex === index
-                  ? "w-20 bg-[#1d3072]"
-                  : "w-4 bg-gray-400"
-              } transition-all rounded`}
-            ></div>
-          ))}
-        </div>
+     {/* MOBILE PROGRESS LINE INDICATOR */}
+<div className="relative w-40 sm:w-56 h-1 bg-white/20 rounded-full mt-4 mx-auto">
+  <div
+    className="h-1 bg-[#D7CC50] rounded-full transition-all duration-500 ease-in-out"
+    style={{
+      width: `${((activeIndex + 1) / cardsData.length) * 100}%`,
+    }}
+  ></div>
+</div>
         <button
           onClick={nextSlide}
           className="bg-[#1d3072] text-white hover:text-black hover:bg-white px-4 py-2 rounded-md shadow-md"

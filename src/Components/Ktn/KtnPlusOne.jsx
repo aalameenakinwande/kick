@@ -2,12 +2,12 @@ import React, { useEffect } from "react";
 // import { Link } from "react-router-dom";
 import AOS from "aos";
 import "aos/dist/aos.css";
-import ktnLogoWhite from "../../Images/ktnLogo/ktnplus_yt.png";
 
 const features = [
+    // { label: "", title: "Live", target: "live" },
+
   { label: "", title: "Afropreneurship", target: "afropreneurship" },
   { label: "", title: "Podcast", target: "podcast" },
-  // { label: "", title: "Originals", target: "originals" },
 ];
 
 export default function KtnPlusOne() {
@@ -51,7 +51,7 @@ export default function KtnPlusOne() {
       {/* ===== Desktop Layout ===== */}
       <div className="hidden lg:block relative z-20 w-full max-w-8xl px-12">
         {/* Logo centered absolutely */}
-        <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-30">
+        {/* <div className="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2 z-30">
         <img
   src={ktnLogoWhite}
   alt="KTN Logo"
@@ -60,7 +60,7 @@ export default function KtnPlusOne() {
   data-aos-delay="200"
 />
 
-        </div>
+        </div> */}
 
         {/* Cards on the left */}
         <div
@@ -100,7 +100,7 @@ export default function KtnPlusOne() {
         data-aos="fade-up"
       >
         {/* Logo */}
-        <div className="flex justify-center w-full">
+        {/* <div className="flex justify-center w-full">
           <img
             src={ktnLogoWhite}
             alt="KTN Logo"
@@ -108,7 +108,7 @@ export default function KtnPlusOne() {
             data-aos="zoom-in"
             data-aos-delay="200"
           />
-        </div>
+        </div> */}
 
         {/* Cards */}
         <div className="flex flex-col gap-6 w-full max-w-xs sm:max-w-sm">

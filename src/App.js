@@ -163,6 +163,8 @@ const shouldShowNavbar =
                    {/* <Route path="/ktn/insights" element={<BlogPage />} />
         <Route path="/ktn/insights/:slug" element={<SingleBlogPage />} /> */}
 
+        
+
 
 
           <Route path="/home" element={<Home />} />

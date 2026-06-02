@@ -38,8 +38,31 @@ const Section = ({ icon, title, children }) => (
 );
 
 export default function KickForm() {
-  const [formData, setFormData] = useState({});
-  const [status, setStatus] = useState("");
+const [formData, setFormData] = useState({
+  businessName: "",
+  ownerName: "",
+  contactNumber: "",
+  email: "",
+  physicalAddress: "",
+  socials: "",
+  website: "",
+  category: "",
+  yearFounded: "",
+  staffCount: "",
+  brandStory: "",
+  uvp: "",
+  topProducts: "",
+  priceRange: "",
+  targetCustomer: "",
+  milestones: "",
+  awards: "",
+  causes: "",
+  filmPermission: "",
+  interviewConsent: "",
+  shootSchedule: "",
+  shortTermGoals: "",
+  longTermGoals: ""
+});  const [status, setStatus] = useState("");
 
   const handleChange = (e) => {
     const { name, value, files, type } = e.target;
@@ -49,16 +72,31 @@ export default function KickForm() {
     });
   };
 
-  const handleSubmit = async (e) => {
-    e.preventDefault();
-    setStatus("Sending...");
-    try {
-      await new Promise((res) => setTimeout(res, 2000));
-      setStatus("Submitted successfully!");
-    } catch {
-      setStatus("Something went wrong. Please try again.");
-    }
-  };
+const handleSubmit = async (e) => {
+  e.preventDefault();
+  setStatus("Sending...");
+
+  try {
+    const response = await fetch(
+      "https://script.google.com/macros/s/AKfycbxVH_kuewhRufD1u-bvodSDNYmx9fzF0FIRZApqkHT3MPbpycHHGj6i1i2pklqxbqRi/exec",
+      {
+        method: "POST",
+        mode: "no-cors",   // IMPORTANT
+        headers: {
+          "Content-Type": "application/json",
+        },
+        body: JSON.stringify(formData),
+      }
+    );
+
+    setStatus("Submitted successfully!");
+    console.log("Submitted:", formData);
+
+  } catch (error) {
+    console.error(error);
+    setStatus("Something went wrong. Please try again.");
+  }
+};
 
   return (
     <section className="min-h-screen py-36 xl:py-44 px-6 bg-gradient-to-br from-[#0c145b] via-[#4b5563] to-[#1e3a8a] text-white font-playfair">

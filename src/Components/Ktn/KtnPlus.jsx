@@ -11,6 +11,7 @@ import KtnPlusOne from "./KtnPlusOne";
 import { Helmet } from "react-helmet";
 import BackToTop from "../Home/NewHome/BackToTop";
 import BackHome from "../Home/NewHome/BackHome";
+import KtnCard from "./KtnCard";
 // import QrPopup from "./QrPopup";
 // import QrImage from "../../Images/eventimages/qrcode.png"
 
@@ -37,17 +38,25 @@ const NewKtnPage = () => {
           <KtnRedBanner />
 
           {/* Give IDs to target sections */}
-         
+                 <div id="live">
 
-          <KtnMedia />
+      <KtnCard />
+                </div>
 
-          <div id="podcast">
+{/* 
+       <div id="live">
+            <KtnPlusSignalRoom />
+          </div> */}
+
+          
+ <div id="podcast">
             <KtnPodcast />
           </div>
+          <KtnMedia />
 
- <div id="signal-room">
-            <KtnPlusSignalRoom />
-          </div>
+         
+
+
           <div id="afropreneurship">
             <KBlog />
           </div>

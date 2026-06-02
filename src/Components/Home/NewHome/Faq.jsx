@@ -16,7 +16,7 @@ const Faq = () => {
         "The Magnet System is our strategy sprint for brands that want to dominate their space. We build the narrative, positioning, and marketing architecture that make you the obvious choice. It’s for founders, executives, and organizations ready to scale influence. You leave with a clear story, positioning blueprint, messaging hierarchy, and a go-to-market plan you can execute immediately.",
     },
     {
-      question: "How does Kick & Co drive marketing and communications?",
+      question: "How does Kick & Co automate marketing and communications?",
       answer:
         "Our Agency System and Kick The Narrative (KTN) Community. With Agency System, we run the entire marketing operation. We handle teams, systems, tools, and campaigns needed to make ongoing strategy work in real life. KTN Community is made up of talented people and trusted partners. They get access to our methods and IP, and we work with them to deliver across our client portfolios.",
     },
@@ -25,10 +25,7 @@ const Faq = () => {
       answer: (
         <>
           <p>
-            Kick the Narrative is our media arm. It’s how we test ideas in the
-            market and build cultural resonance. It feeds insights into strategy
-            and amplifies everything we create. Strategy builds the system. KTN
-            drives the signal.
+           Kick The Narrative is our own magnet system. We use media for leverage and test ideas in the market to build cultural resonance. KTN tightens our understanding of what works and amplifies our authority signal in the market
           </p>
           <div className="mt-4">
             <a
